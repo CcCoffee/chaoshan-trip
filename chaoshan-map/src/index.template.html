@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>潮汕 · 3D 旅行导览地图</title>
+<meta name="description" content="潮州 / 汕头 / 揭阳 3D 旅行导览地图：真实地形、实拍照片、逐站自动导览。">
+<style>
+:root{
+  --bg:#0a1420; --bg2:#0f1d2e; --panel:#0e1a29; --panel2:#13233a;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --text:#e9eff7; --muted:#8ea2b9; --faint:#5f7389;
+  --t1:#ffc857; --t2:#ff7d6b; --t3:#45d6c6;
+  --sb:400px; --sb-cur:400px; --ease:cubic-bezier(.22,.7,.24,1);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background:var(--bg); color:var(--text); overflow:hidden;
+  font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased; user-select:none; -webkit-user-select:none;
+}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+#stage{position:fixed;inset:0;overflow:hidden;background:radial-gradient(120% 90% at 50% 20%,#15283d 0%,#0a1420 62%,#070d16 100%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:none;cursor:grab}
+#gl.dragging{cursor:grabbing}
+#gl.hot{cursor:pointer}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.pin-label{
+  position:absolute;left:0;top:0;display:flex;align-items:center;gap:6px;
+  padding:3px 9px 3px 4px;border-radius:999px;white-space:nowrap;
+  background:rgba(9,17,28,.78);border:1px solid var(--line2);
+  font-size:12px;line-height:1.5;color:#dfe8f3;pointer-events:auto;cursor:pointer;
+  opacity:0;transition:opacity .18s linear;will-change:transform,opacity;
+  box-shadow:0 2px 10px rgba(0,0,0,.35);
+}
+.pin-label.on{opacity:1}
+.pin-label .num{
+  display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;border-radius:999px;
+  font-size:11px;font-weight:700;color:#0a1420;background:var(--c);font-variant-numeric:tabular-nums;
+}
+.pin-label .nm{font-weight:600;letter-spacing:.01em}
+.pin-label.active{background:rgba(12,22,36,.95);border-color:var(--c);color:#fff;box-shadow:0 0 0 1px var(--c),0 6px 22px rgba(0,0,0,.5)}
+.pin-label.active .nm{color:var(--c)}
+.pin-label.hot{border-color:rgba(255,255,255,.5);color:#fff}
+.geo-label{
+  position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;
+  color:rgba(214,228,244,.42);font-size:13px;letter-spacing:.42em;text-indent:.42em;font-weight:600;
+  text-shadow:0 1px 6px rgba(0,0,0,.7);opacity:0;transition:opacity .3s linear;will-change:transform,opacity;
+}
+.geo-label.on{opacity:1}
+.geo-label.city{color:rgba(240,246,255,.82);font-size:14px;letter-spacing:.2em;text-indent:.2em}
+.geo-label.river{color:rgba(128,196,255,.72);font-size:11px;letter-spacing:.3em;text-indent:.3em;font-style:italic}
+
+/* ---------- 顶部信息 ---------- */
+#brand{position:fixed;left:18px;top:16px;z-index:6;pointer-events:none;max-width:min(46vw,420px)}
+#brand h1{margin:0;font-size:22px;line-height:1.25;letter-spacing:.06em;font-weight:800}
+#brand h1 b{color:var(--t1);font-weight:800}
+#brand p{margin:6px 0 0;color:var(--muted);font-size:12.5px;line-height:1.55}
+#routes{position:fixed;left:18px;top:76px;z-index:6;display:flex;gap:4px;padding:4px;border-radius:12px;background:rgba(11,20,33,.92);border:1px solid var(--line2)}
+#routes button{padding:6px 14px;border-radius:9px;font-size:12.5px;font-weight:700;color:var(--muted)}
+#routes button:hover{color:#fff}
+#routes button.on{background:var(--t1);color:#0a1420}
+#routes button.on[data-r="food"]{background:#c08cff}
+#legend .lg{display:none}
+#legend .lg.on{display:block}
+#legend .bar.dia{width:11px;margin:0 3px;border-radius:2px;transform:rotate(45deg)}
+.listbox{display:none}
+.listbox.on{display:block}
+.dotsrow{display:none}
+.dotsrow.on{display:flex}
+#legend{
+  position:fixed;left:18px;top:126px;z-index:6;padding:10px 12px;border-radius:12px;
+  background:rgba(11,20,33,.86);border:1px solid var(--line);backdrop-filter:none;
+}
+#legend .row{display:flex;align-items:center;gap:9px;font-size:12px;color:#cfdaea;padding:2.5px 0}
+#legend .bar{width:16px;border-radius:3px;background:var(--c);box-shadow:0 0 10px -2px var(--c)}
+#legend .t{font-weight:700;color:var(--c);width:14px}
+#legend .hint{margin-top:6px;padding-top:7px;border-top:1px solid var(--line);color:var(--faint);font-size:11px;line-height:1.5;max-width:210px}
+
+/* ---------- 导览控制条 ---------- */
+#tour{
+  position:fixed;bottom:20px;left:50%;z-index:7;display:flex;align-items:center;gap:6px;
+  padding:8px 10px;border-radius:16px;background:rgba(11,20,33,.93);border:1px solid var(--line2);
+  box-shadow:0 12px 34px rgba(0,0,0,.45);
+  transform:translate3d(calc(-50% - var(--sb-cur)/2),0,0);transition:transform .32s var(--ease);
+}
+#tour button{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#cfdaea}
+#tour button:hover{background:rgba(255,255,255,.08);color:#fff}
+#tour button svg{width:16px;height:16px;fill:currentColor}
+#tour .play{width:42px;height:42px;border-radius:13px;background:var(--t1);color:#0a1420}
+#tour .play:hover{background:#ffd27a;color:#0a1420}
+#tour .meta{min-width:190px;padding:0 8px}
+#tour .meta .k{font-size:11px;color:var(--muted);letter-spacing:.08em}
+#tour .meta .v{font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
+#tour .bar{height:3px;border-radius:2px;background:rgba(255,255,255,.12);margin-top:5px;overflow:hidden}
+#tour .bar i{display:block;height:100%;width:0;background:var(--t1);border-radius:2px}
+#tour .dots{display:flex;gap:3px;padding:0 6px 0 2px;max-width:230px;flex-wrap:nowrap;overflow:hidden}
+#tour .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.2);flex:none;cursor:pointer;transition:background .2s,transform .2s}
+#tour .dots i:hover{background:rgba(255,255,255,.55)}
+#tour .dots i.on{background:var(--c,var(--t1));transform:scale(1.35)}
+#tour .dots i.done{background:rgba(255,255,255,.45)}
+
+/* ---------- 侧栏 ---------- */
+#side{
+  position:fixed;top:0;right:0;bottom:0;width:var(--sb);z-index:8;display:flex;flex-direction:column;
+  background:var(--panel);border-left:1px solid var(--line);
+  transform:translate3d(0,0,0);transition:transform .32s var(--ease);
+  box-shadow:-18px 0 44px rgba(0,0,0,.35);
+}
+body.sb-off #side{transform:translate3d(102%,0,0)}
+#side .tabs{display:flex;gap:2px;padding:12px 12px 0;border-bottom:1px solid var(--line);flex:none}
+#side .tabs button{
+  padding:8px 14px 10px;font-size:13px;font-weight:700;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;
+}
+#side .tabs button.on{color:var(--text);border-bottom-color:var(--t1)}
+#side .tabs .sp{flex:1}
+#side .tabs .x{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:var(--muted);margin-bottom:4px}
+#side .tabs .x:hover{background:rgba(255,255,255,.08);color:#fff}
+#side .tabs .x svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#side .scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#side .scroll::-webkit-scrollbar{width:8px}
+#side .scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:8px;border:2px solid var(--panel)}
+.pane{display:none;padding:14px 16px 26px}
+.pane.on{display:block}
+.card{display:none}
+.card.on{display:block}
+.card .photo{position:relative;border-radius:12px;overflow:hidden;background:#0a1320;aspect-ratio:3/2;border:1px solid var(--line)}
+.card .photo img{display:block;width:100%;height:100%;object-fit:cover}
+.card .photo .swap{position:absolute;right:8px;bottom:8px;display:flex;gap:4px}
+.card .photo .swap button{width:26px;height:26px;border-radius:8px;background:rgba(8,14,23,.72);border:1px solid var(--line2);display:grid;place-items:center;color:#fff}
+.card .photo .swap button svg{width:12px;height:12px;fill:currentColor}
+.card .photo .swap button.on{background:var(--t1);color:#0a1420;border-color:transparent}
+.card .credit{margin:7px 2px 0;font-size:11px;color:var(--faint);line-height:1.5;word-break:break-word}
+.card .credit a{color:#7fa8d6;text-decoration:none}
+.card .credit a:hover{text-decoration:underline}
+.card h2{margin:14px 0 2px;font-size:21px;line-height:1.3;letter-spacing:.02em}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;font-size:11.5px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#c6d3e4}
+.chip.tier{background:color-mix(in srgb,var(--c) 16%,transparent);border-color:color-mix(in srgb,var(--c) 45%,transparent);color:var(--c);font-weight:700}
+.card .sum{margin:10px 0 0;color:#cfdaea;font-size:13.5px}
+.card h3{margin:18px 0 6px;font-size:12px;letter-spacing:.14em;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:8px}
+.card h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{position:relative;padding:4px 0 4px 17px;font-size:13.5px;color:#dbe5f1}
+.card li::before{content:"";position:absolute;left:2px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--c)}
+.card ul.tips li::before{border-radius:2px;background:transparent;border:1.5px solid var(--t1);width:6px;height:6px;top:11px}
+.card .meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.card .meta div{padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.card .meta .k{font-size:11px;color:var(--muted)}
+.card .meta .v{font-size:13px;font-weight:600;margin-top:1px}
+.card .coord{font-variant-numeric:tabular-nums;font-size:12px;color:var(--muted);margin-top:12px}
+.card .nav{display:flex;gap:8px;margin-top:14px}
+.card .nav button{flex:1;padding:9px 10px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:13px;font-weight:600;color:#dbe5f1}
+.card .nav button:hover{background:rgba(255,255,255,.12);color:#fff}
+
+.city-h{margin:16px 2px 8px;font-size:12px;letter-spacing:.16em;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:8px}
+.city-h::after{content:"";flex:1;height:1px;background:var(--line)}
+.city-h:first-child{margin-top:2px}
+.item{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:7px;border-radius:11px;border:1px solid transparent}
+.item:hover{background:rgba(255,255,255,.05)}
+.item.on{background:rgba(255,200,87,.1);border-color:rgba(255,200,87,.35)}
+.item .th{width:64px;height:44px;border-radius:8px;overflow:hidden;flex:none;background:#0a1320;border:1px solid var(--line)}
+.item .th img{width:100%;height:100%;object-fit:cover;display:block}
+.item .tx{min-width:0;flex:1}
+.item .n{font-size:13.5px;font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .s{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.item .idx{font-size:11px;font-weight:700;color:#0a1420;background:var(--c);border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 5px;flex:none;font-variant-numeric:tabular-nums}
+.note{margin:18px 2px 0;font-size:11.5px;color:var(--faint);line-height:1.65}
+
+/* 侧栏收起后的展开按钮 */
+#open{
+  position:fixed;top:16px;right:16px;z-index:9;width:40px;height:40px;border-radius:12px;
+  background:rgba(11,20,33,.93);border:1px solid var(--line2);display:grid;place-items:center;color:#dbe5f1;
+  opacity:0;pointer-events:none;transform:translate3d(8px,0,0);transition:opacity .25s linear,transform .25s var(--ease);
+  box-shadow:0 8px 24px rgba(0,0,0,.4);
+}
+body.sb-off #open{opacity:1;pointer-events:auto;transform:none}
+#open:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+#open svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+
+/* 右下工具 */
+#tools{position:fixed;right:calc(var(--sb-cur) + 16px);bottom:20px;z-index:7;display:flex;flex-direction:column;gap:6px;transition:right .32s var(--ease)}
+#tools button{width:36px;height:36px;border-radius:11px;background:rgba(11,20,33,.93);border:1px solid var(--line2);display:grid;place-items:center;color:#cfdaea}
+#tools button:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+#tools button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#tools button.compass svg{transition:transform .1s linear}
+#fps{position:fixed;left:18px;bottom:20px;z-index:6;font:11px/1.4 ui-monospace,Menlo,monospace;color:var(--muted);background:rgba(11,20,33,.8);padding:5px 8px;border-radius:8px;border:1px solid var(--line);display:none;white-space:pre}
+#help{position:fixed;left:18px;bottom:20px;z-index:5;font-size:11px;line-height:1.6;color:var(--faint);pointer-events:none;max-width:190px}
+body.fps-on #fps{display:block} body.fps-on #help{display:none}
+#err{position:fixed;inset:auto 0 0 0;z-index:20;padding:12px 18px;background:#3b1418;color:#ffd9d9;font-size:12.5px;display:none;white-space:pre-wrap}
+
+@media (max-width:900px){
+  :root{--sb:min(400px,92vw)}
+  #brand h1{font-size:18px} #brand p{display:none} #routes{top:52px} #legend{top:100px}
+  #tour .dots{display:none} #tour .meta{min-width:140px}
+}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl" tabindex="0" aria-label="潮汕 3D 地图，可拖拽平移、滚轮缩放、点击图钉查看景点"></canvas>
+  <div id="labels"></div>
+</div>
+
+<div id="brand">
+  <h1>潮汕 · <b>3D 旅行导览</b></h1>
+  <p>潮州 · 汕头 · 揭阳　真实地形与河道 · 实拍照片 · 逐站自动导览</p>
+</div>
+<div id="routes" role="group" aria-label="路线切换">
+  <button data-r="sights" class="on" aria-pressed="true" title="景点导览 (1)">景点导览</button>
+  <button data-r="food" aria-pressed="false" title="美食路线 (2)">美食路线</button>
+</div>
+<div id="legend" aria-label="图钉层级说明">
+  <div class="lg on" data-r="sights">
+    <div class="row" style="--c:var(--t1)"><span class="t">T1</span><span class="bar" style="height:16px"></span><span>必去地标 · 最高</span></div>
+    <div class="row" style="--c:var(--t2)"><span class="t">T2</span><span class="bar" style="height:11px"></span><span>核心景点 · 中</span></div>
+    <div class="row" style="--c:var(--t3)"><span class="t">T3</span><span class="bar" style="height:7px"></span><span>小众延伸 · 最低</span></div>
+  </div>
+  <div class="lg" data-r="food">
+    <div class="row" style="--c:#c08cff"><span class="t">必</span><span class="bar dia" style="height:13px"></span><span>必吃招牌 · 紫色菱形</span></div>
+    <div class="row" style="--c:#f2a0d8"><span class="t">顺</span><span class="bar dia" style="height:9px"></span><span>顺路一尝 · 粉色菱形</span></div>
+  </div>
+  <div class="hint">拖拽平移 · 滚轮/双指缩放 · 右键或双指旋转 · 点击图钉或标签看详情</div>
+</div>
+
+<div id="tour" role="group" aria-label="自动导览控制">
+  <button id="tPrev" aria-label="上一站" title="上一站 (←)"><svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM20 5v14L9.5 12z"/></svg></button>
+  <button id="tPlay" class="play" aria-label="播放导览" title="播放/暂停 (空格)"><svg id="tPlayIcon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+  <button id="tNext" aria-label="下一站" title="下一站 (→)"><svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM4 5v14l10.5-7z"/></svg></button>
+  <div class="meta">
+    <div class="k" id="tK">自动导览 · 未开始</div>
+    <div class="v" id="tV">点击播放，从第一站开始</div>
+    <div class="bar"><i id="tBar"></i></div>
+  </div>
+  <div class="dots" id="tDots"></div>
+</div>
+
+<div id="tools">
+  <button class="compass" id="bNorth" aria-label="指北" title="指北 (N)"><svg viewBox="0 0 24 24"><path d="M12 3l4 9-4 9-4-9z"/><path d="M12 3l4 9h-8z" fill="currentColor" stroke="none"/></svg></button>
+  <button id="bIn" aria-label="放大" title="放大 (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="bOut" aria-label="缩小" title="缩小 (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="bHome" aria-label="回到全景" title="回到全景 (R)"><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v9a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg></button>
+</div>
+
+<button id="open" aria-label="展开侧栏" title="展开侧栏 (Esc)"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+
+<aside id="side" aria-label="景点详情与列表">
+  <div class="tabs">
+    <button id="tabDetail" class="on" aria-selected="true">当前站点</button>
+    <button id="tabList" aria-selected="false">全部景点</button>
+    <span class="sp"></span>
+    <button class="x" id="bClose" aria-label="收起侧栏" title="收起侧栏 (Esc)"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="scroll">
+    <div class="pane on" id="paneDetail"></div>
+    <div class="pane" id="paneList"></div>
+  </div>
+</aside>
+
+<div id="help">地形 SRTM/Terrarium<br>河道与道路 © OpenStreetMap<br>照片 Wikimedia Commons</div>
+<div id="fps"></div>
+<div id="err"></div>
+
+<script>/*__THREE__*/</script>
+<script>window.__DATA__=/*__DATA__*/;</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

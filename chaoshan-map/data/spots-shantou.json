@@ -1,0 +1,542 @@
+{
+  "city": "汕头",
+  "spots": [
+    {
+      "id": "shantou-xiaogongyuan",
+      "name": "小公园·中山纪念亭",
+      "tier": 1,
+      "lat": 23.35795,
+      "lon": 116.66955,
+      "coordSource": "commons-gps",
+      "summary": "扇形放射状骑楼街区的中心，中山纪念亭是老城地标",
+      "highlights": [
+        "全国罕见的扇形放射状骑楼街区，以中山纪念亭为核心向四周延展，被称为「没有围墙的博物馆」，是中国保存最完整的开埠区之一",
+        "中山纪念亭：八角攒尖顶、覆绿琉璃瓦、檐下垂挂红灯笼的中式亭，是小公园最具标志性的建筑",
+        "周边骑楼立面中西合璧，拱券窗、白色线脚与雕花山花墙并存，老招牌如「南生貿易公司」至今仍在营业",
+        "小公园开埠区为受保护的历史街区，汕头开埠文化陈列馆、侨批文物馆都在步行范围内"
+      ],
+      "tips": [
+        "小公园开埠区全天开放，无需门票、无需预约",
+        "汕头开埠文化陈列馆（金平区小公园街道永平路1号）周二至周日 9:00~17:00，免费开放",
+        "侨批文物馆（金平区外马路18号）周二至周日 9:00~17:00，周一闭馆，需刷身份证参观",
+        "傍晚骑楼亮灯后最有味道，建议从外马路一侧切入放射状街巷，少走回头路"
+      ],
+      "bestSeason": "全年皆宜；春秋气候温和，10月至次年4月适合傍晚拍照",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://www.amap.com/ranking/shantou/scenic",
+        "https://view.inews.qq.com/k/20240329A05JK400",
+        "https://www.nfnews.com/content/ry5JLMza3Z.html",
+        "https://commons.wikimedia.org/wiki/File:20250930_Zhongshan_Jinianting.jpg",
+        "https://nominatim.openstreetmap.org/search?q=%E5%B0%8F%E5%85%AC%E5%9B%AD%2C%20%E6%B1%95%E5%A4%B4%E8%80%81%E5%9F%8E&format=json"
+      ],
+      "photos": [
+        {
+          "file": "Xiaogongyuan.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Xiaogongyuan.jpg",
+          "author": "Sgnpkd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Sgnpkd / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "The Small Park Square (Sio Kong Ng) in Shantou (Swatow) City.",
+          "photoGps": null,
+          "takenAt": "2018-12-25 15:03:52",
+          "localPath": "assets/raw/shantou-xiaogongyuan.jpg",
+          "width": 1920,
+          "height": 918,
+          "seen": "全景横幅：灰白石板铺成的扇形广场，右侧矗立着红柱绿琉璃瓦顶的中山纪念亭（八角多层攒尖顶、每层檐下垂挂红灯笼），左侧与中部是连续三四层的骑楼——圆弧转角、拱券窗、白色线脚，墙上有旧式商号招牌与海报；广场上有行人与摊贩。",
+          "verified": true
+        },
+        {
+          "file": "20230206 Sun Yat-sen Memorial Pavilion 01.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:20230206_Sun_Yat-sen_Memorial_Pavilion_01.jpg",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Windmemories / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "Sun Yat-sen Memorial Pavilion",
+          "photoGps": null,
+          "takenAt": "2023-02-06 12:59:26",
+          "localPath": "assets/raw/shantou-xiaogongyuan-2.jpg",
+          "width": 1800,
+          "height": 1200,
+          "seen": "近景：中山纪念亭占画面主体——三层八角亭身、红柱、绿琉璃瓦翘角、层层挂满红灯笼，亭内沿石栏与台阶可见；后方是米黄色骑楼立面，正面有「南生貿易公司」招牌与红色五角星装饰，亭前石阶上有游人坐着休息。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-mayudao",
+      "name": "妈屿岛",
+      "tier": 2,
+      "lat": 23.33766,
+      "lon": 116.74751,
+      "coordSource": "wikipedia",
+      "summary": "汕头港出海口的放鸡山，旧时「鸡港樯林」曾入选汕头八景",
+      "highlights": [
+        "位于汕头港出海口，面积约0.97平方公里，海拔39米，海岸线长2.3公里",
+        "旧称放鸡山（或放鸡岛）：旧时渔民出海前携活鸡登岛祭拜妈祖、拜毕放生，遂得名",
+        "二十世纪三十年代，「妈屿岛旅游区观潮」「鸡港樯林」两景曾入选当时的汕头八景",
+        "从礐石风景名胜区的飘然亭俯瞰，可望妈屿岛在粼粼波光中若隐若现"
+      ],
+      "tips": [
+        "与礐石风景名胜区隔海相望，可先在礐石飘然亭俯瞰全岛轮廓再决定登岛",
+        "礁石海岸湿滑，观潮前查好潮汐时间，穿防滑鞋",
+        "岛上以原住渔村景观为主，补给点少，建议自备饮水与防晒",
+        "距汕头老城有一定距离，旺季过汕头海湾大桥容易堵车，预留通行时间"
+      ],
+      "bestSeason": "春秋两季；9月至次年4月海况较稳，避开台风季",
+      "visitMinutes": 90,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/妈屿",
+        "https://www.wikidata.org/wiki/Q10943000",
+        "https://mzrb.meizhou.cn/html/2025-04/15/content_380463.htm",
+        "https://touch.dujia.qunar.com/pg/cq-detail/index?ctrDepId=447&ctrId=26866975&pid=3559271137"
+      ],
+      "photos": [
+        {
+          "file": "Double Island, Entrance to Swatow Harbor.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Double_Island,_Entrance_to_Swatow_Harbor.jpg",
+          "author": "Lai Afong",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "attribution": "摄影：Lai Afong / Wikimedia Commons / Public domain",
+          "desc": "Photograph in From Afong, Photographer.",
+          "photoGps": null,
+          "takenAt": "between 1860 and 1880",
+          "localPath": "assets/raw/shantou-mayudao.jpg",
+          "width": 1920,
+          "height": 1387,
+          "seen": "黑白历史照片（非现代实景）：远景低平的海岸线上坐落着一排民居，左中为低缓山丘，右侧是一座突兀的岩石小丘，前方是平静开阔的水面与淡淡雾气。这是妈屿岛（双屿）在汕头港出海口的旧日样貌。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-queshi",
+      "name": "礐石风景名胜区",
+      "tier": 2,
+      "lat": 23.33519,
+      "lon": 116.67423,
+      "coordSource": "commons-gps",
+      "summary": "汕头八景之首，海山石洞奇观与三江汇流同框",
+      "highlights": [
+        "国家AAAA级旅游景区，总面积13.47平方公里，1989年被评为广东省第一批省级风景名胜区，素有「汕头八景之首」美誉",
+        "地处韩江、榕江、练江三江汇合出海处，与汕头老市区隔海相望",
+        "花岗岩丘陵地貌，以「海、山、石、洞」为特色，规划啸石、塔山、焰峰、香炉山、笔架山、苏安六大景区",
+        "景区内保存着原英国领事馆、基督教堂等近代西式建筑群，植被覆盖率超90%"
+      ],
+      "tips": [
+        "自2020年1月1日起免门票，景区内设索道与滑道，可省下不少爬山体力",
+        "飘然亭是最佳观景点，360度俯瞰内海湾，三江汇流与跨海大桥同框",
+        "水路有轮渡从市区直达，1元轮渡是性价比最高的进景区方式",
+        "雨季石面湿滑，垂虹洞等路段需要攀爬，建议穿防滑鞋并预留半天"
+      ],
+      "bestSeason": "春秋两季；秋冬季能见度高，夏季注意防晒与雷雨",
+      "visitMinutes": 180,
+      "factSources": [
+        "https://baike.baidu.com/view/139324.htm",
+        "https://mzrb.meizhou.cn/html/2025-04/15/content_380463.htm",
+        "https://commons.wikimedia.org/wiki/File:Shantou,_Guangdong_0462.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Shantou, Guangdong 0462.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Shantou,_Guangdong_0462.jpg",
+          "author": "drnan tu",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "attribution": "摄影：drnan tu / Wikimedia Commons / CC BY-SA 2.0",
+          "desc": "礐石风景名胜区",
+          "photoGps": [23.335188, 116.674230],
+          "takenAt": "2012-07-13 15:56:17",
+          "localPath": "assets/raw/shantou-queshi.jpg",
+          "width": 1808,
+          "height": 1198,
+          "seen": "从礐石山上俯瞰：前景是景区索道的上下站与缆车吊厢（右侧一节红色车厢），中景是横跨江面的礐石大桥（双塔斜拉桥）与大片被潮水分割的滩涂、盐田，远处是海面与层叠的山影；照片带 MetaGPS 白框。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-nanaodq",
+      "name": "南澳大桥",
+      "tier": 2,
+      "lat": 23.44970,
+      "lon": 116.91041,
+      "coordSource": "wikipedia",
+      "summary": "全长11.08公里的跨海大桥，一桥连通汕头与南澳岛",
+      "highlights": [
+        "全长11.08公里，东起南澳县长山尾、西至濠江区莱芜围，2015年1月1日建成通车",
+        "为广东省第二长跨海大桥，也是南澳岛唯一的对外陆路通道，属539国道的一部分",
+        "双塔斜拉桥形制，桥塔顶部有红色「南澳大桥」题字，跨海面与大片潮滩相接",
+        "桥上实行限速管理，行人以及非机动车辆禁止上桥"
+      ],
+      "tips": [
+        "通车后曾实行潮汐式单向交替放行，上桥前先查当日限行公告",
+        "桥面风大、里程长，旺季过桥容易拥堵，建议避开周末与节假日高峰",
+        "长山尾一侧与莱芜围一侧的桥头都适合拍全桥与通航航道",
+        "过岛需换乘大桥摆渡公交或自驾，非机动车与行人不能上桥"
+      ],
+      "bestSeason": "全年可通行；7至9月台风季大桥可能因风速临时管控",
+      "visitMinutes": 45,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/南澳大桥",
+        "https://commons.wikimedia.org/wiki/File:20230203_Nan%27ao_Bridge.jpg"
+      ],
+      "photos": [
+        {
+          "file": "20230203 Nan'ao Bridge.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:20230203_Nan%27ao_Bridge.jpg",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Windmemories / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "Nan'ao Bridge",
+          "photoGps": null,
+          "takenAt": "2023-02-03 18:07:11",
+          "localPath": "assets/raw/shantou-nanaodq.jpg",
+          "width": 1800,
+          "height": 1200,
+          "seen": "黄昏逆光的跨海大桥：白色双塔斜拉桥从画面右侧横贯而出，桥塔顶部有红色「南澳大桥」四字，拉索呈扇面展开，桥面车流亮起车灯，桥下是被潮水分割的滩涂与航道，远处是雾蒙蒙的海面。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-qingao",
+      "name": "青澳湾（南澳岛）",
+      "tier": 1,
+      "lat": 23.43055,
+      "lon": 117.13245,
+      "coordSource": "commons-gps",
+      "summary": "南澳岛东端的月眉形海湾，「东方夏威夷」与北回归线标志塔所在",
+      "highlights": [
+        "位于南澳岛东端，呈月眉形、湾口朝东南，海滩宽1公里、深0.95公里、长2.9公里",
+        "东海与南海在此海域交汇，被称为「东方夏威夷」，是南澳县最知名的旅游景点",
+        "内设广东南澳青澳湾国家级海洋公园",
+        "湾边即北回归线标志塔「自然之门」——中国第11座、也是唯一一座建在海岛上的北回归线标志塔"
+      ],
+      "tips": [
+        "南澳岛2015年被评为国家AAAA级旅游景区，入岛免费",
+        "海湾东侧背靠风车山，白色风机沿山脊排开，是最标志性的取景背景",
+        "正午沙面反光刺眼、日照强，建议傍晚到沙滩戏水看日落",
+        "湾内沙质松软，涨潮时海水推进较快，注意看潮汐与现场救生旗"
+      ],
+      "bestSeason": "9月至次年4月；夏季人多且日晒强，避开台风季",
+      "visitMinutes": 150,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/青澳湾",
+        "https://zh.wikipedia.org/wiki/南澳岛",
+        "https://commons.wikimedia.org/wiki/File:20230204_Qing%27ao_Beach,_Nan%27ao_County.jpg",
+        "https://commons.wikimedia.org/wiki/File:青澳湾_-_panoramio.jpg"
+      ],
+      "photos": [
+        {
+          "file": "20230204 Qing'ao Beach, Nan'ao County.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:20230204_Qing%27ao_Beach,_Nan%27ao_County.jpg",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Windmemories / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "Qing'ao Beach, Nan'ao County",
+          "photoGps": null,
+          "takenAt": "2023-02-04 13:49:21",
+          "localPath": "assets/raw/shantou-qingao.jpg",
+          "width": 1800,
+          "height": 1200,
+          "seen": "沙滩全景：右前方层层白浪涌上宽阔的黄沙海岸线，岸边搭着几组彩色遮阳棚；左侧山脊上密集排布着白色风力发电机，山脚建有成片高层度假公寓楼，天空多云。",
+          "verified": true
+        },
+        {
+          "file": "青澳湾 - panoramio.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:青澳湾_-_panoramio.jpg",
+          "author": "燕离飞",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "摄影：燕离飞 / Wikimedia Commons / CC BY-SA 3.0",
+          "desc": "青澳湾",
+          "photoGps": [23.430548, 117.132454],
+          "takenAt": "Taken on 1 May 2010",
+          "localPath": "assets/raw/shantou-qingao-2.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "从高处俯瞰海湾：画面右侧是伸入海中的岩石岬角，左下角露出一小段弧形沙滩与一条临海公路，中部是平静的浅蓝海湾与远处层叠的丘陵，海面上有一只小船，天空薄云。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-zongbingfu",
+      "name": "南澳总兵府",
+      "tier": 2,
+      "lat": 23.45479,
+      "lon": 117.09689,
+      "coordSource": "commons-gps",
+      "summary": "明清闽粤分治的军事重镇旧址，门前留存「郑成功招兵树」",
+      "highlights": [
+        "明万历三年（1575）设「协守潮澳等处地方专驻南澳副总兵」，分属粤、闽两省；明万历四年（1576）首任副总兵白玘纪选址建南澳城",
+        "清康熙二十四年（1685）升设总兵，南澳总兵府由此成为粤东重要的海防中枢",
+        "总兵府门外至今留存「郑成功招兵树」——郑成功自福建南下入粤、在南澳岛招兵反清时留下的旧迹",
+        "深澳镇的府衙建筑群保留着清代衙署的中轴布局与石刻题记"
+      ],
+      "tips": [
+        "府内为清代衙署格局，重点看门楣、石碑与照壁上的题刻",
+        "与深澳古镇、宋井、雄镇关同在南澳岛西线，可安排半天连游",
+        "总兵府位于岛上小镇内，距南澳大桥下桥处长山尾较远，需另行安排交通",
+        "南澳岛为广东唯一海岛县，岛上景点分散，建议包车或租电动车环岛"
+      ],
+      "bestSeason": "全年；春秋两季登岛舒适，避开台风季",
+      "visitMinutes": 90,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/南澳县",
+        "https://zh.wikipedia.org/wiki/南澳岛",
+        "https://commons.wikimedia.org/wiki/File:2002年南澳岛总兵府_zong_bin_fu_-_panoramio.jpg"
+      ],
+      "photos": [
+        {
+          "file": "2002年南澳岛总兵府 zong bin fu - panoramio.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:2002年南澳岛总兵府_zong_bin_fu_-_panoramio.jpg",
+          "author": "wanghongliu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "摄影：wanghongliu / Wikimedia Commons / CC BY-SA 3.0",
+          "desc": "2002年南澳岛总兵府 zong bin fu",
+          "photoGps": [23.454785, 117.096885],
+          "takenAt": "Taken on 13 July 2002",
+          "localPath": "assets/raw/shantou-zongbingfu.jpg",
+          "width": 1280,
+          "height": 960,
+          "seen": "总兵府门前广场：白墙灰瓦的府墙前立着一根高杆挂着褪色三角旗，中间是带瓦檐的朱红大门，左侧墙面斑驳留有旧标语残迹，右侧墙上有「地天配德」「师爷」等石刻题字与两块小碑；画面下方有水印「广东省汕头市南澳县深澳镇 南澳总兵府 2002年7月13日」。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-sanchongya",
+      "name": "三囱崖灯塔 / 南澳风车山",
+      "tier": 3,
+      "lat": 23.40394,
+      "lon": 117.13658,
+      "coordSource": "knowledge",
+      "summary": "南澳岛东南岸的红白灯塔与成片白色风机同框的海景",
+      "highlights": [
+        "三囱崖灯塔位于南澳县云澳镇东南海岸，与长山尾灯塔、钱澳湾灯塔同为南澳岛的三座灯塔",
+        "建在伸向海面的花岗岩礁石之上，红白配色的塔身与开阔的礁石海岸构成标志性画面",
+        "岛上「风车山」沿山脊密集排布白色风力发电机，是南澳岛最上镜的海岸线之一",
+        "所在的南澳岛2015年被评为国家AAAA级旅游景区，2013年入选首批国家级海洋生态文明示范区"
+      ],
+      "tips": [
+        "灯塔位于海崖上，附近多为礁石与草地，注意脚下湿滑、远离崖边",
+        "想拍灯塔与风机同框宜选上午侧光或傍晚，晴天蓝色海面效果最好",
+        "云澳镇一带是南澳生蚝与渔港的聚集地，可顺路尝本地海鲜",
+        "从青澳湾到云澳镇需沿环岛公路绕行，路窄弯多，骑行请注意来车"
+      ],
+      "bestSeason": "10月至次年4月海风稳定、能见度高；台风季风大浪高",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/南澳县",
+        "https://nominatim.openstreetmap.org/search?q=%E4%B8%89%E5%9B%B1%E5%B4%96%E7%87%88%E5%A1%94%2C%20%E5%8D%97%E6%BE%B3&format=json",
+        "https://commons.wikimedia.org/wiki/File:南澳島三囱崖燈塔_Sancong_Cliff_Lighthouse,_Nan%27ao_Island.jpg"
+      ],
+      "photos": [
+        {
+          "file": "南澳島三囱崖燈塔 Sancong Cliff Lighthouse, Nan'ao Island.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:南澳島三囱崖燈塔_Sancong_Cliff_Lighthouse,_Nan%27ao_Island.jpg",
+          "author": "Dust Chan 尘邸谚",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Dust Chan 尘邸谚 / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "Sancong Cliff Lighthouse, Nan'ao Island",
+          "photoGps": null,
+          "takenAt": "2025-09-24 12:44:45",
+          "localPath": "assets/raw/shantou-sanchongya.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "晴朗蓝天下的海崖：前景是布满花岗岩巨石与矮草的陡坡，一座红顶白身的圆柱形灯塔与旁边一座较矮的方塔并立在崖沿；左侧是碧蓝的大海，海面上有两艘船，远处岸上有起重机与低矮建筑。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-donghaian",
+      "name": "东海岸公园",
+      "tier": 3,
+      "lat": 23.32661,
+      "lon": 116.77552,
+      "coordSource": "knowledge",
+      "summary": "龙湖区滨海公园，傍晚海岸线与新城天际线同框",
+      "highlights": [
+        "位于龙湖区龙腾街道的滨海带上，是汕头东海岸新城一侧的开放公园",
+        "隔水相望的是东海岸新城的天际线——沿海岸排开的高层住宅与写字楼群",
+        "公园以海岸堤线、亲水平台与滨海步道见长，是看海上日落、拍城市蓝调时刻的热门机位",
+        "周边配套成熟，餐饮与便利店密集，适合安排在日落时段"
+      ],
+      "tips": [
+        "傍晚沿海岸线骑行或步行是最佳体验，夕阳洒在海面波光粼粼",
+        "海边风大，秋冬夜晚注意加衣",
+        "公园免费开放，但节假日傍晚人流大，自驾停车位紧张",
+        "可与东海岸大道沿线的其他滨海点串成一条半日线路"
+      ],
+      "bestSeason": "全年；10月至次年4月海风凉爽，最适合傍晚活动",
+      "visitMinutes": 90,
+      "factSources": [
+        "https://nominatim.openstreetmap.org/search?q=%E4%B8%9C%E6%B5%B7%E5%B2%B8%E5%85%AC%E5%9B%AD%2C%20%E6%B1%95%E5%A4%B4%E5%B8%82&format=json",
+        "https://www.amap.com/ranking/shantou/scenic",
+        "https://commons.wikimedia.org/wiki/File:Shantou_East_Coast_CBD.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Shantou East Coast CBD.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Shantou_East_Coast_CBD.jpg",
+          "author": "Puekai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Puekai / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "The new CBD of Shantou on the east coast, facing the Taiwan strait, as viewed from Dahao Island.",
+          "photoGps": null,
+          "takenAt": "2022-10-02",
+          "localPath": "assets/raw/shantou-donghaian.jpg",
+          "width": 1920,
+          "height": 1078,
+          "seen": "黄昏远眺：画面下方是前景的草丛与灌木，远处海湾对岸是连绵成片的高层住宅与写字楼天际线，多栋塔楼仍挂着施工塔吊；天边云层被夕阳染成粉紫色，海面呈深蓝色。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "shantou-bolanzhongxin",
+      "name": "潮汕历史文化博览中心",
+      "tier": 3,
+      "lat": 23.32360,
+      "lon": 116.70964,
+      "coordSource": "knowledge",
+      "summary": "南滨新城「潮博中心」，潮汕文化四大展馆合一的建筑地标",
+      "highlights": [
+        "位于汕头市濠江区南滨新城、礐石风景名胜区笔架山下、面向汕头内海湾，2014年动工兴建，2021年10月试运营",
+        "由中国工程院院士、建筑设计大师何镜堂领衔设计，总建筑面积约7万平方米、建筑高46.3米",
+        "造型融山海、红头船与潮汕民居五行山墙：向海一面似延绵山脊与出海船头，向山一面似海潮涌动与起翘屋脊",
+        "内设汕头美术馆、潮汕华侨历史博物馆、潮汕非物质文化遗产展示馆、汕头市城市规划展览馆四大公益性展馆"
+      ],
+      "tips": [
+        "地址在汕头市濠江区南滨路中段（南滨路与文博东路交叉口西南约150米），公交「潮汕历史文化博览中心站」可达",
+        "开放时间：周二至周五 9:00-17:00，周六、周日及法定节假日 9:00-17:30，周一闭馆；门票免费",
+        "大厅围绕「时光隧道」展开，中央的红头船模型是室内最值得拍的一处",
+        "与南滨公园、礐石景区在同一人文轴线上，可安排半天连游"
+      ],
+      "bestSeason": "全年；室内展馆，适合雨天或酷暑天气的备选行程",
+      "visitMinutes": 150,
+      "factSources": [
+        "https://dfz.gd.gov.cn/index/yxgd/gdyj/content/post_4299022.html",
+        "https://baike.baidu.com/item/潮汕历史文化博览中心/15851801",
+        "https://www.shantou.gov.cn/edu/ymys/tzgg/content/post_2382819.html",
+        "https://whly.gd.gov.cn/service_new/hdyg/content/mpost_4281518.html"
+      ],
+      "photos": [],
+      "noPhotoReason": "Wikimedia Commons 未收录该建筑的照片。已尝试 4 组检索词：'潮汕历史文化博览中心'、'潮汕文化 博览中心'、'Chaoshan Culture Exhibition Center museum Shantou'，以及按坐标的 geosearch（23.29/116.70 半径 4km，均无相关建筑照片）；Category:Buildings in Shantou、Category:Shantou、Category:Nan'ao County 分类下也没有该建筑。"
+    },
+    {
+      "id": "chenghai-zhanglin",
+      "name": "樟林古港（澄海）",
+      "tier": 3,
+      "lat": 23.56091,
+      "lon": 116.82833,
+      "coordSource": "knowledge",
+      "summary": "明末清初粤东第一大港，海上丝路三大起源地之一的货栈老街",
+      "highlights": [
+        "位于汕头市澄海区东里镇，1556年开埠，是明末清初的粤东第一大港，有「通洋总汇」「河海交会之墟」之称",
+        "与南宋泉州港、元明漳州月港并称中国海上丝绸之路的三大重要起源地",
+        "清康熙开海禁后第一艘红头船即从樟林出海；如今古港河畔立着红头船模型，是景区的地标性景观",
+        "新兴街建于嘉庆七年（1802年），又称「货栈街」，清代货栈建筑群至今保存完整"
+      ],
+      "tips": [
+        "全天开放、门票免费；地址在汕头市澄海区樟林古港（324国道西约130米），导航「樟林古港」",
+        "樟林片区还有陈慈黉故居、南生公司等侨宅古建，可拼成一条半日线路",
+        "老街多为青砖石板路，店铺与民居混住，参观时注意保持安静",
+        "是澄海区「丝路寻踪文化游」线路第一站，可沿324国道串联程洋冈古村落继续走"
+      ],
+      "bestSeason": "全年；秋冬凉爽，适合慢慢逛老街",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://www.peopleapp.com/rmharticle/30022432117",
+        "https://static.nfapp.southcn.com/content/201910/05/c2682923.html",
+        "http://www.bigemap.net/city-78358.html",
+        "https://commons.wikimedia.org/wiki/File:樟林古港.jpg"
+      ],
+      "photos": [
+        {
+          "file": "樟林古港.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:樟林古港.jpg",
+          "author": "DouO",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：DouO / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "2017年修缮前",
+          "photoGps": null,
+          "takenAt": "2017-01-10",
+          "localPath": "assets/raw/chenghai-zhanglin.jpg",
+          "width": 1618,
+          "height": 1080,
+          "seen": "黄昏逆光下的樟林古港标志性石牌：白色石柱上自上而下竖刻「樟林古港」四个金色大字，立在石栏与台阶之上；背后是绿树掩映的一座多层仿古建筑，右侧是一栋米黄色楼房，天空被夕阳染成金橙渐变。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaoyang-lianhuafeng",
+      "name": "潮阳莲花峰",
+      "tier": 3,
+      "lat": 23.18366,
+      "lon": 116.60939,
+      "coordSource": "knowledge",
+      "summary": "潮阳八景之一「莲峰海色」，海门文天祥石像所在的滨海景区",
+      "highlights": [
+        "位于潮阳区海门镇的莲花峰风景区，「莲峰海色」是明代「潮阳八景」之一",
+        "明万历三十九年（1611）文天祥率兵入潮，其忠义故事成为莲花峰的文化内核",
+        "民国三十二年（1943）潮阳大饥荒，海门莲花峰下埋有约11000具遗骸，园区设有相关纪念设施",
+        "「大湖晴波」与「莲峰海色」两景同处海门镇的国家AAA级风景区内"
+      ],
+      "tips": [
+        "景区以滨海步道、礁石与文天祥石像为主，适合日落时段游览",
+        "文天祥石像立于大石之上，石上刻有红色题铭，是园内最醒目的取景点",
+        "潮阳八景中多已废弃或划归潮南区，「大湖晴波」「莲峰海色」是保存与景观最好的两处",
+        "海门镇另有文光塔、潮阳博物馆，可顺路一并参观"
+      ],
+      "bestSeason": "春秋两季；夏季海边日晒强，注意防晒补水",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/潮阳区",
+        "https://nominatim.openstreetmap.org/search?q=%E8%8E%B2%E8%8A%B1%E5%B3%B0%E9%A3%8E%E6%99%AF%E5%8C%BA%2C%20%E6%BD%AE%E9%98%B3&format=json",
+        "https://commons.wikimedia.org/wiki/File:莲花峰文天祥像.jpg"
+      ],
+      "photos": [
+        {
+          "file": "莲花峰文天祥像.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:莲花峰文天祥像.jpg",
+          "author": "CundiP",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "attribution": "摄影：CundiP / Wikimedia Commons / CC0",
+          "desc": "文天祥像，汕头市莲花峰风景区。",
+          "photoGps": null,
+          "takenAt": "2023-06-03 16:21:05",
+          "localPath": "assets/raw/chaoyang-lianhuafeng.jpg",
+          "width": 1920,
+          "height": 2560,
+          "seen": "仰拍一座立于巨大花岗岩巨石之上的文天祥石像：长袍垂落、右手按于胸前、左手垂握、朝天仰首；巨石正面刻有红色行书题铭（部分被水渍遮挡），草地上另有红色题字，背景是茂密的木麻黄树林与浅蓝天空。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    }
+  ]
+}

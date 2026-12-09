@@ -1,0 +1,459 @@
+{
+  "city": "潮州",
+  "spots": [
+    {
+      "id": "chaozhou-guangjiqiao",
+      "name": "广济桥（湘子桥）",
+      "tier": 1,
+      "lat": 23.66565,
+      "lon": 116.64832,
+      "coordSource": "commons-gps",
+      "summary": "中国四大古桥之一，全球仅存的可启闭浮桥",
+      "highlights": [
+        "始建于南宋乾道七年（1171年），初为浮桥、初名康济桥，自两岸向江心逐段修筑，至绍定元年（1228年）建成23墩",
+        "明宣德十年（1435年）潮州知府王源重修，桥上修筑楼阁12座、桥屋126间，并统一名称为广济桥；嘉靖九年减舟六只，形成「十八梭船廿四洲」的格局",
+        "清雍正二年（1724年）知府张自谦再修，并铸铁牛二只分置西桥第八墩与东桥第十二墩，以「镇桥御水」",
+        "与赵州桥、洛阳桥、卢沟桥并称中国四大古桥，为中国第一座启闭式浮桥；全桥长约520米，现存古桥21座，1988年1月列入第三批全国重点文物保护单位"
+      ],
+      "tips": [
+        "2003至2007年按明代最辉煌时期形制修复，恢复了「十八梭船」的启闭式浮桥，登桥为步行观光桥",
+        "桥中间的浮桥在夜间会收回，白天过桥可体验梭船开合",
+        "登桥需购买门票，票价与登桥截止时间以现场公告为准；傍晚沿江亮灯后灯光秀更适合拍照",
+        "民间有「仙佛造桥」传说，东岸称湘子桥、西岸称广济桥，导览时留意两种叫法的来历"
+      ],
+      "bestSeason": "全年皆宜；秋冬江面风大视野开阔，傍晚亮灯后最出片",
+      "visitMinutes": 60,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/广济桥_(潮州)",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Qiao_2013.10.26_15-41-44.jpg",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Bridge_20191211.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Chaozhou Guangji Qiao 2013.10.26 15-41-44.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Qiao_2013.10.26_15-41-44.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Zhangzhugang / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "潮州广济桥",
+          "photoGps": { "lat": 23.665653, "lon": 116.648317 },
+          "takenAt": "2013-10-26 15:41:44",
+          "localPath": "assets/raw/chaozhou-guangjiqiao.jpg",
+          "width": 1920,
+          "height": 1280,
+          "seen": "广济桥西端的牌楼亭：灰白花岗岩须弥座台基配石栏杆，四根白色石柱托起黑木梁架、灰瓦翘角的重檐歇山顶亭，亭檐下悬黑底金字「廣濟橋」匾额，柱身刻绿色行书对联，檐角挂红灯笼。亭后有黑色铁栏与说明碑，右侧立白色石碑刻「廣濟橋」三字。晴天正午，蓝天白云，台阶为花岗岩。",
+          "verified": true
+        },
+        {
+          "file": "Chaozhou Guangji Bridge 20191211.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Bridge_20191211.jpg",
+          "author": "Akira CA",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "attribution": "摄影：Akira CA / Wikimedia Commons / CC BY-SA 3.0",
+          "desc": "Guangji Bridge, Chaozhou, taken on 11 December 2019",
+          "photoGps": null,
+          "takenAt": "2019-12-11 10:49:09",
+          "localPath": "assets/raw/chaozhou-guangjiqiao-2.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "桥中段浮桥与桥亭：深色木板铺成的步行桥面，两侧红漆木栏杆与铁链，桥上架双重脊灰瓦歇山顶亭，亭下悬金字匾额。桥两端与两侧是拼接的梭船。桥上竖着红黄配色的活动幡旗，旗面写「潮州湘桥好风流 十八梭船廿四洲」并带中国邮政标识，另有数面小旗；桥上有行人、推着红伞小车的摊贩。两侧是韩江水色，岸边有古树与石栏。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-paifangjie",
+      "name": "牌坊街（太平路）",
+      "tier": 1,
+      "lat": 23.66197,
+      "lon": 116.64331,
+      "coordSource": "commons-gps",
+      "summary": "太平路上的古牌坊群，潮州古城的文化中轴",
+      "highlights": [
+        "太平路是潮州古城的传统商业街，牌坊林立而被称作牌坊街；潮州新八景中即有「坊街庭乐」",
+        "街上的古牌坊多建于明清，为纪念历代的进士、状元、榜眼与名宦而立，题额与楹联多出自名儒手笔",
+        "周边的南门十巷、许驸马府与旧西门街共同组成潮州老城古民居建筑群，2013年被列为第七批全国重点文物保护单位",
+        "忠节坊是潮州古城区留存至今唯一的一座古牌坊，原牌楼已被水泥覆盖，后改作金山中学门楼"
+      ],
+      "tips": [
+        "潮州市级文保单位集中在老城一带，建议把牌坊街与开元寺、己略黄公祠、广济门城楼串成一条步行线",
+        "街两侧多是传统骑楼与老字号商铺，傍晚灯亮后人相对少，牌坊轮廓也更好看",
+        "各坊题额与楹联颇有讲究，拍摄时注意仰角，别只拍牌坊背面",
+        "老城街巷密集且多为单向通行，导航建议直接搜具体牌坊名，例如「十相留声坊」"
+      ],
+      "bestSeason": "全年皆宜；秋冬干爽适合长时间步行，节庆时牌坊街有灯饰",
+      "visitMinutes": 90,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/潮州老城古民居建筑群",
+        "https://zh.wikipedia.org/wiki/潮州市",
+        "https://zh.wikipedia.org/wiki/忠节坊",
+        "https://commons.wikimedia.org/wiki/File:Arch_street_of_Chaozhou1.jpg",
+        "https://commons.wikimedia.org/wiki/File:Arch_Street_of_Chaozhou3.jpg",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Laocheng_Guminju_Jianzhuqun_2013.10.27_11-27-50.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Arch street of Chaozhou1.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Arch_street_of_Chaozhou1.jpg",
+          "author": "Polar1",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "attribution": "摄影：Polar1 / Wikimedia Commons / CC BY 3.0",
+          "desc": "潮州牌坊街（既太平路）的十相留声坊",
+          "photoGps": null,
+          "takenAt": "2010-02-18",
+          "localPath": "assets/raw/chaozhou-paifangjie.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "牌坊街街景：白石牌坊横跨街道，三间四柱、楼顶较高，正面横匾为绿色「十相留聲」四字（自右向左读），下方另有一方浅褐色石匾刻着立坊人名录，两侧夹景石与雀替通体镂空雕人物故事。街道两侧是骑楼式旧屋——左侧为白色瓷砖贴面二三楼房与黄色遮阳篷，右侧为灰色砖砌老厝；街口挂着红灯笼，远处街尾还可见另一座牌坊，行人往来，天空发白逆光。",
+          "verified": true
+        },
+        {
+          "file": "Arch Street of Chaozhou3.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Arch_Street_of_Chaozhou3.jpg",
+          "author": "Polar1",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "attribution": "摄影：Polar1 / Wikimedia Commons / CC BY 3.0",
+          "desc": "潮州牌坊街之理学儒宗坊",
+          "photoGps": null,
+          "takenAt": "",
+          "localPath": "assets/raw/chaozhou-paifangjie-2.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "理学儒宗坊仰视特写：白石牌坊横匾为绿色「理學儒宗」四字（自右向左读），其下一方浅褐色石匾刻有「萬曆甲戌科進士」等立坊文字；檐角立石狮，雀替与横枋通体透雕人物故事与凤凰、白鹤、麒麟等吉祥图案。画面右侧挂着黑底金字的「石鼓巷」指示招牌与黄色箭头。天空过曝偏白。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-kaiyuansi",
+      "name": "开元寺",
+      "tier": 2,
+      "lat": 23.66499,
+      "lon": 116.64451,
+      "coordSource": "commons-gps",
+      "summary": "唐开元年间创建的岭南名刹，潮州佛教祖庭",
+      "highlights": [
+        "始建于唐玄宗开元二十六年（738年），最初名为「莲花寺」，元代称「开元万寿禅寺」，明代以后改称「开元镇国禅寺」并沿用至今",
+        "佛教全国重点寺院，2001年6月25日被国务院列入第五批全国重点文物保护单位",
+        "寺内另设泰佛殿，是开元寺的参观点之一；山门与殿宇的灰塑、嵌瓷脊饰与木雕装饰同属潮汕工艺体系"
+      ],
+      "tips": [
+        "位于湘桥区开元路，是佛教全国重点寺院兼全国重点文物保护单位，参观时留意寺内禁拍区域",
+        "2020年7月起恢复开放，开放时段与是否需要预约请以寺方或官方公告为准",
+        "看点集中在山门、泰佛殿一线的木雕、嵌瓷与灰塑工艺，潮汕手作值得细看",
+        "可与广济门城楼、牌坊街串成古城西线步行，全程约1公里"
+      ],
+      "bestSeason": "全年皆宜；秋冬干爽，适合细看木雕与嵌瓷工艺",
+      "visitMinutes": 60,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/开元寺_(潮州)",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Kaiyuan_Si_2013.10.26_14-13-09.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Chaozhou Kaiyuan Si 2013.10.26 14-13-09.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Chaozhou_Kaiyuan_Si_2013.10.26_14-13-09.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Zhangzhugang / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "潮州开元寺山门",
+          "photoGps": { "lat": 23.664992, "lon": 116.644513 },
+          "takenAt": "2013-10-26 14:13:09",
+          "localPath": "assets/raw/chaozhou-kaiyuansi.jpg",
+          "width": 1920,
+          "height": 1280,
+          "seen": "开元寺山门：红墙黑门的五开间门楼，灰瓦重檐歇山顶，山脊有嵌瓷宝顶与火焰形脊饰，檐下挂金黄色灯笼；正中悬黑底金字匾额，两侧立柱刻黑底金字对联，门前一对石狮。左右两侧各开一间圆花窗与拱形侧门，侧门上方另有小匾。寺前以红色金属围栏围合，门前是灰色铺装路面与一名行人，背景两株落叶后的枯树立于晴空下。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-guangjimen",
+      "name": "广济门城楼（广济楼）",
+      "tier": 2,
+      "lat": 23.6657,
+      "lon": 116.64781,
+      "coordSource": "wikipedia",
+      "summary": "潮州古城七城门楼之首，正对广济桥的东门楼",
+      "highlights": [
+        "明洪武三年（1370年）佶良辅重修潮州城墙时建立，是潮州古城七城门楼之首，正对广济桥；现一、二楼为广济桥史陈列馆",
+        "三层总高18.85米，建筑面积1192.72平方米，重檐歇山顶仿宫殿式建筑，玻璃瓦红绳墙、朱柱子格子窗",
+        "三楼悬有一口铸于南宋绍兴四年（1134年）的巨型铜钟，原置马王庙，庙废后移置于此",
+        "民国20年（1931年）大修时部分木构架改用钢筋混凝土结构；1989年6月29日列入第三批广东省文物保护单位，2004年依据清代《潮州古城图》按明代结构整修"
+      ],
+      "tips": [
+        "与广济桥东端相接，傍晚可先登城楼看日落，再过桥看夜景",
+        "一二层为广济桥史陈列馆，票价与开放时间以现场公告为准",
+        "沿城楼南北两侧可走2000多米古城墙，路旁另有竹木门、上水门、下水门3座古城楼",
+        "注意抬头看匾：一楼「岭东首邑」、二楼「东为万春」、三楼「广济楼」，均为名家手笔"
+      ],
+      "bestSeason": "全年皆宜；傍晚到城楼可同时拍古城墙与广济桥灯光秀",
+      "visitMinutes": 45,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/广济门城楼",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Xiangqiao_Guangji_Men_Chenglou_20201116.111731.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Chaozhou Xiangqiao Guangji Men Chenglou 20201116.111731.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Chaozhou_Xiangqiao_Guangji_Men_Chenglou_20201116.111731.jpg",
+          "author": "古海岚遗址",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：古海岚遗址 / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "广济门城楼，位于广东省潮州市湘桥区。属于广东省文物保护单位。",
+          "photoGps": null,
+          "takenAt": "2020-11-16 11:17:31",
+          "localPath": "assets/raw/chaozhou-guangjimen.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "广济门城楼正面全景：夯土与青砖砌筑的城墙正中开拱券门洞，洞上嵌白色石匾刻「廣濟門」。城楼为三层重檐歇山顶，灰瓦翘角、红柱栏杆，三层檐下挂满红灯笼，自上而下悬黑底金字匾额「廣濟樓」「東為萬春」「嶺東首邑」。城墙两侧雉堞连绵。门前广场上停着一辆白色SUV，有推人力三轮车的老人、举相机拍照的游客与散步的行人，墙上贴有禁停标志。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-hanwengongci",
+      "name": "韩文公祠",
+      "tier": 2,
+      "lat": 23.66637,
+      "lon": 116.65488,
+      "coordSource": "commons-gps",
+      "summary": "纪念韩愈的专祠，潮州八景之一「韩祠橡木」",
+      "highlights": [
+        "位于韩江东岸笔架山山顶西麓中轴线上，现址始建于南宋淳熙十六年（1189年），元、明、清各代均有续修，现主体基本为明清建筑",
+        "是中国大陆现存保存最完整、历史最久远的纪念唐代韩愈的专祠，2006年5月25日列入第六批全国重点文物保护单位",
+        "「韩祠橡木」为潮州八景之一，相传与韩愈亲手栽种的橡树有关；韩愈在潮州仅八个月，留下《祭十二郎文》等名篇",
+        "祠内存有清代重刻的《潮州韩文公庙碑》与饶宗颐行草书写、王大宝诗文的《韩木赞》等古碑刻"
+      ],
+      "tips": [
+        "登韩文公祠要爬笔架山石阶，建议预留体力；山上视野开阔，可俯瞰韩江与古城",
+        "祠内古碑与木构值得细看，节假日人流较多，宜错峰",
+        "与广济桥、韩江东岸的滨江路可串成一条线，下山后顺路逛街",
+        "开放时段与票务信息请以官方公告为准"
+      ],
+      "bestSeason": "全年皆宜；秋冬山上视野更通透",
+      "visitMinutes": 60,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/韩文公祠",
+        "https://zh.wikipedia.org/wiki/潮州市",
+        "https://commons.wikimedia.org/wiki/File:Chaozhou_Hanwengong_Ci_2013.10.27_09-00-51.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Chaozhou Hanwengong Ci 2013.10.27 09-00-51.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Chaozhou_Hanwengong_Ci_2013.10.27_09-00-51.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Zhangzhugang / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "潮州韩文公祠石牌坊大门",
+          "photoGps": { "lat": 23.666367, "lon": 116.654882 },
+          "takenAt": "2013-10-27 09:00:51",
+          "localPath": "assets/raw/chaozhou-hanwengongci.jpg",
+          "width": 1920,
+          "height": 1280,
+          "seen": "韩文公祠入口的三间四柱白石牌坊，横匾为金色「韓文公祠」四字（自右向左读），两侧石柱与栏板刻着麒麟、花卉等浅浮雕，下方设黑色铁栅栏门。牌坊后是笔架山山坡，密林苍翠；左上角露出一栋白墙蓝窗的二三层小楼。园内有修剪整齐的绿篱、盆栽棕榈与苏铁，地面铺浅色石板；右墙可见「入口 Way in」「出口 Exit」指示牌与「售票处」木牌。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-jiluehuang",
+      "name": "己略黄公祠",
+      "tier": 2,
+      "lat": 23.66806,
+      "lon": 116.64389,
+      "coordSource": "wikipedia",
+      "summary": "清代家庙，以通体木雕装饰著称",
+      "highlights": [
+        "位于湘桥区义安路铁巷72号，是清代潮州名臣黄锦（号己略）的家庙，2001年6月25日列入第五批全国重点文物保护单位",
+        "以木雕装饰著称，梁架、雀替、檩枋通通透雕，题材多为戏文与历史故事，被视为潮州木雕艺术的代表",
+        "屋脊剪瓷雕花脊瓦，灰塑与彩绘沿用潮汕传统做法，是看清代潮州祠堂装饰的样本",
+        "己略黄公祠与牌坊街、开元寺同处潮州古城核心区，是把老城祠庙与街巷串成一条动线的关键一站"
+      ],
+      "tips": [
+        "祠堂内空间紧凑、遮阴有限，夏季参观建议上午前往",
+        "木雕细节多在梁架高处，抬头看比低头看更能看到精华",
+        "开放时段与票务以现场公告为准",
+        "参观完可顺路去牌坊街与开元寺，老城多为步行街巷"
+      ],
+      "bestSeason": "春秋两季；梅雨与酷暑时室内闷热，秋冬最舒适",
+      "visitMinutes": 40,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/己略黄公祠",
+        "https://commons.wikimedia.org/wiki/File:己略黄公祠1.jpg"
+      ],
+      "photos": [
+        {
+          "file": "己略黄公祠1.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:己略黄公祠1.jpg",
+          "author": "三璞",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：三璞 / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "己略黄公祠。",
+          "photoGps": null,
+          "takenAt": "2016-10-04 12:24:24",
+          "localPath": "assets/raw/chaozhou-jiluehuang.jpg",
+          "width": 1920,
+          "height": 1278,
+          "seen": "己略黄公祠正殿的仰视近景：灰瓦重檐歇山顶，檐口饰以通体灰塑与嵌瓷的卷草与人物纹样，檐下是层层叠叠的深色木构梁架与斗拱，通通透雕，柱列白色石柱。殿内光线幽暗。前景有两株高挑的散尾葵与一株羽状叶的苏铁，栽在浅色大花盆里；廊下有几位游客走过，左侧停着一辆红色电动车，天空湛蓝并飘着白云。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-longhuzhai",
+      "name": "龙湖古寨",
+      "tier": 3,
+      "lat": 23.55892,
+      "lon": 116.64717,
+      "coordSource": "commons-gps",
+      "summary": "潮安龙湖镇的清代侨乡古民居群",
+      "highlights": [
+        "位于潮州市潮安区龙湖镇，古寨建筑群为广东省文物保护单位，公布时间为2012年10月20日，历史年代为清至民国",
+        "2012年龙湖古寨被评为首批「中国传统村落」，是潮汕侨乡民居的代表",
+        "寨内街巷纵横，老厝、宗祠与骑楼式店面相连，传统手工业作坊仍混居其间",
+        "龙湖镇下辖龙湖社区、市头、市尾、三英、下阁、阁一、阁二、塘东、东升、湖边、后郭、银湖与麟一至麟四等村寨，古寨核心在龙湖社区"
+      ],
+      "tips": [
+        "位于潮安区，距潮州古城约20公里，适合与古城行程拼成一整天",
+        "古寨内以步行为主，巷道较窄，自驾需停在寨外再步行进入",
+        "寨内仍有居民居住，参观请注意分寸，避免打扰",
+        "开放时间与导览方式以当地安排为准，建议先在镇上游客中心了解"
+      ],
+      "bestSeason": "秋冬两季；夏季闷热多雨，午后雷阵雨常见",
+      "visitMinutes": 90,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/龙湖古寨建筑群",
+        "https://zh.wikipedia.org/wiki/龙湖镇_(潮州市)",
+        "https://zh.wikipedia.org/wiki/广东省中国传统村落列表",
+        "https://commons.wikimedia.org/wiki/File:Longhu_Village_02.jpg",
+        "https://commons.wikimedia.org/wiki/File:龙湖古寨北门_-_panoramio.jpg"
+      ],
+      "photos": [
+        {
+          "file": "Longhu Village 02.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Longhu_Village_02.jpg",
+          "author": "STW932",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：STW932 / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "Main street in Longhu Village",
+          "photoGps": null,
+          "takenAt": "2018-02-06 12:26:56",
+          "localPath": "assets/raw/chaozhou-longhuzhai.jpg",
+          "width": 1920,
+          "height": 1440,
+          "seen": "龙湖古寨主街：狭长的石板巷道，两侧是白墙灰瓦的潮汕老厝，山墙作硬山顶，屋脊带嵌瓷装饰，沿街挂着一串串红灯笼。墙上有春联与商号招牌——右侧白墙写着「潮州手拉朱泥壶 非物质文化遗产遗产」，左侧有黑底金字招牌与「品茗」广告旗，另有介绍传统文化的展板。一位老人骑车迎面驶来，巷口停着一辆自行车。天空晴朗。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "chaozhou-fenghuangshan",
+      "name": "凤凰山（单丛茶山）",
+      "tier": 3,
+      "lat": 23.86632,
+      "lon": 116.60854,
+      "coordSource": "commons-gps",
+      "summary": "粤东第一高峰鸟髻山下的单丛茶产地",
+      "highlights": [
+        "凤凰山是潮汕最重要的文化与地理地标之一，主峰鸟髻山海拔约1497.8米，被称为「潮汕屋脊」，是粤东最高峰",
+        "这里是中国优质乌龙茶最重要产区之一，尤以凤凰单丛闻名，山地茶园层层叠叠",
+        "潮州新八景中有「凤凰天池」，凤凰山也是潮安区主要的自然景观度假地"
+      ],
+      "tips": [
+        "山上以盘山公路与步道为主，弯道多、坡陡，自驾或包车更省力",
+        "优质单丛多产自海拔较高的老枞茶园，购茶认准山场与树龄",
+        "山区天气多变，夏季午后多雷阵雨，雨雾天拍照反而出片但要注意路滑",
+        "与潮州古城相距较远，建议单独安排半天以上"
+      ],
+      "bestSeason": "春季采茶季与秋季最佳（春茶、秋茶品质最好）；雨季山路湿滑需注意",
+      "visitMinutes": 180,
+      "factSources": [
+        "https://en.wikipedia.org/wiki/Phoenix_Mountain_(Chaozhou)",
+        "https://zh.wikipedia.org/wiki/潮州市",
+        "https://commons.wikimedia.org/wiki/File:夕照下的茶园_-_panoramio.jpg"
+      ],
+      "photos": [
+        {
+          "file": "夕照下的茶园 - panoramio.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:夕照下的茶园_-_panoramio.jpg",
+          "author": "gdczjkk",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "attribution": "摄影：gdczjkk / Wikimedia Commons / CC BY 3.0",
+          "desc": "夕照下的茶园",
+          "photoGps": { "lat": 23.866319, "lon": 116.608538 },
+          "takenAt": "2009-05-12",
+          "localPath": "assets/raw/chaozhou-fenghuangshan.jpg",
+          "width": 3648,
+          "height": 2736,
+          "seen": "逆光黄昏的茶山：画面右上伸出几片巨大的芭蕉叶，边缘被夕阳勾出金边；前景与中景是层层成行的茶垄，灌木修剪整齐；中景有一片香蕉林、电线杆与横过的电线；远处是连绵起伏的青山，太阳正从山脊后落下，树木成剪影，天空呈淡紫灰色。整体偏暗、暖调，是傍晚的茶园景。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "raoping-daoyunlou",
+      "name": "道韵楼（八角楼）",
+      "tier": 3,
+      "lat": 23.97667,
+      "lon": 116.82306,
+      "coordSource": "wikipedia",
+      "summary": "中国现存最大的八角形客家围楼",
+      "highlights": [
+        "又称八角楼，位于广东省潮州市饶平县北部三饶镇南联村，是目前为止中国最大的八角形客家围楼",
+        "始建于1477年（明成化十三年），1587年（明万历十五年）建成，经三代人历时110多年完工；2006年5月25日列入第六批全国重点文物保护单位",
+        "座南朝北，内切圆直径101.2米，周长328米，墙厚1.6米，总面积约1万平方米",
+        "土楼为黄氏族人兴建居住，鼎盛时可容纳约300多人，现尚有100多人居住在土楼中"
+      ],
+      "tips": [
+        "在饶平县三饶镇南联村，距潮州古城约40公里，需包车或班车前往",
+        "围楼内部为环形民居格局，抬头可见木构与夯土墙结合的层层结构",
+        "仍有居民实际居住，参观请走公共动线，不要进入住户私人空间",
+        "清晨与黄昏光线更适合拍全景，午后顶光较强"
+      ],
+      "bestSeason": "秋冬两季；避开台风季与梅雨",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/道韵楼",
+        "https://commons.wikimedia.org/wiki/File:道韵楼全景.jpg"
+      ],
+      "photos": [
+        {
+          "file": "道韵楼全景.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:道韵楼全景.jpg",
+          "author": "Zzjgbc",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "attribution": "摄影：Zzjgbc / Wikimedia Commons / CC BY-SA 3.0",
+          "desc": "道韵楼全景",
+          "photoGps": null,
+          "takenAt": "2005-02-03",
+          "localPath": "assets/raw/raoping-daoyunlou.jpg",
+          "width": 3744,
+          "height": 1080,
+          "seen": "超宽幅全景俯拍：灰瓦屋面层层叠叠，围合成一个巨大的八角形环形，中间是露天的内院土场，院内一排修剪成球的绿篱环绕，中央有一座带山水画与「崇德堂」题字的大照壁牌坊式门，地面可见一台银色水塔与几株小树。外围是两层的连续环形走马廊，木栏与灰瓦沿八角线转折；远处是连绵青山，天空发白。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    }
+  ]
+}

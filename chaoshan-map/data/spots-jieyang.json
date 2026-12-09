@@ -1,0 +1,241 @@
+{
+  "city": "揭阳",
+  "spots": [
+    {
+      "id": "jieyang-xuegong",
+      "name": "揭阳学宫（孔庙）",
+      "tier": 2,
+      "lat": 23.53868,
+      "lon": 116.35136,
+      "coordSource": "commons-gps",
+      "summary": "岭南规模最大的孔庙建筑群，潮汕文脉的源头所在",
+      "highlights": [
+        "始建于南宋绍兴十年（1140年），为揭阳学宫建置之始，现存格局为清光绪二年（1876年）大规模重修后所留",
+        "中轴线依次为棂星门、泮池、三山门、大成殿、崇圣祠，揭阳孔庙占地约1.5万平方米，由130多间房屋组成",
+        "大成殿为高台基、重檐歇山顶，龙船形正脊配黄色琉璃瓦，殿内存清代8位皇帝御书匾",
+        "2013年3月被列为第七批全国重点文物保护单位，被赞为岭南地区规模最大、配套最完善、保存最完整的同类历史建筑组群"
+      ],
+      "tips": [
+        "位于榕城区韩祠路一带，导航可搜「揭阳学宫」，与进贤门城楼、城隍庙同属一条古城人文动线，可一并步行",
+        "建筑群分左中右三路，中路保存最完整，建议以中轴线由南向北依次参观，边走边看木雕与匾额",
+        "1925年周恩来在第一、二次东征时曾在崇圣祠办公，1927年南昌起义部队到达揭阳时曾在此开会，喜欢红色历史可留意展陈",
+        "学宫内的崇圣祠与棂星门一带对宗教活动较敏感，参观时请留意现场标识与开放安排"
+      ],
+      "bestSeason": "秋冬（10月至次年3月）天高气爽，适合长时间步行细看木雕与院落；夏季注意防晒补水",
+      "visitMinutes": 60,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/%E6%8F%AD%E9%98%B3%E5%AD%A6%E5%AE%AB",
+        "https://static.nfnews.com/content/202409/30/c10134804.html?enterColumnId=11959",
+        "https://static.nfapp.southcn.com/content/202007/14/c3766308.html"
+      ],
+      "photos": [
+        {
+          "file": "Jieyang Xuegong 2013.10.27 14-56-31.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Jieyang_Xuegong_2013.10.27_14-56-31.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Zhangzhugang / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "揭阳学宫 大成殿及东庑",
+          "photoGps": [23.538677, 116.351355],
+          "takenAt": "2013-10-27 14:56:31",
+          "localPath": "assets/raw/jieyang-xuegong.jpg",
+          "width": 1600,
+          "height": 1067,
+          "seen": "横向构图，白日实拍。画面左侧是重檐歇山顶的大成殿，橙红色琉璃瓦顶带精美脊饰与翘角；右侧是长长的东庑廊庑，红漆木门与门窗一字排开。殿前铺着宽阔的青石板铺地广场，沿边整齐摆放着一排修剪成锥形的绿植盆景与带栏杆的石栏，天空湛蓝少云，远处可见现代建筑与塔吊。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "jieyang-jinxianmen",
+      "name": "进贤门·揭阳城隍庙",
+      "tier": 3,
+      "lat": 23.53718,
+      "lon": 116.35316,
+      "coordSource": "commons-gps",
+      "summary": "揭阳古城唯一存留的城门，与城隍庙同处一地",
+      "highlights": [
+        "进贤门始建于明代天启元年（1621年），是揭阳古城东西南北四门之外增设的第五门，也是唯一保存至今的城门",
+        "因城楼通抵揭阳学宫、寄望「增进贤士」而得名，结构为城门、城楼、亭台三合一的单体建筑，是国内罕见的形制",
+        "「谯楼晓角」为揭阳古八景之一，明清时楼上有更夫击柝报晓，角声唤醒全城",
+        "紧邻的揭阳城隍庙建于宋绍兴十年（1140年），现存庙宇为明洪武二年（1369年）重建，是广东现存规模最大、工艺最精的城隍庙"
+      ],
+      "tips": [
+        "地址在榕城区进贤门大道进贤门城楼一带，导航「进贤门城楼」即可，公交多路可达",
+        "进贤门被揭阳人称作「红亭」，至今仍是古城最重要的公交枢纽与交通环岛",
+        "每月第一个周五晚楼前广场有猜灯谜活动，周六晚二楼定期举行潮汕讲古，值得留意行程安排",
+        "正月城隍庙「迎老爷」大巡游队伍会从城隍庙出发、经进贤门出城，是全年最盛大的潮汕民俗场面"
+      ],
+      "bestSeason": "全年皆宜，以傍晚至夜间最美；正月廿前后庙会巡游氛围最浓",
+      "visitMinutes": 45,
+      "factSources": [
+        "http://www.jyrongcheng.gov.cn/sy/zjzc/zcly/content/post_938913.html",
+        "https://www.jynews.net/newsWeb/toDetail?desId=110149",
+        "https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/53939952.html",
+        "https://static.nfnews.com/content/202409/30/c10134804.html?enterColumnId=11959"
+      ],
+      "photos": [
+        {
+          "file": "进贤门-2.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:%E8%BF%9B%E8%B4%A4%E9%97%A8-2.jpg",
+          "author": "Thyj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Thyj / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "揭阳进贤门城楼",
+          "photoGps": [23.537175, 116.353158],
+          "takenAt": "2018-05-01 15:00:04",
+          "localPath": "assets/raw/jieyang-jinxianmen.jpg",
+          "width": 1600,
+          "height": 1200,
+          "seen": "横向构图，白日实拍，贴近仰拍进贤门城楼二层。画面是红白相间的城楼墙体与深绿色中式木格花窗，屋檐下沿斜向挂着一串红灯笼，檐角有灰塑装饰。墙面正中偏下嵌着一方金字匾额，按传统从右向左读作「進賢門」，匾旁还镶着花鸟小瓷画。墙基为粗石砌筑并留有一道排水铜管。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "jiexi-huangmanzhai",
+      "name": "黄满磜瀑布（揭西）",
+      "tier": 2,
+      "lat": 23.57277,
+      "lon": 115.99104,
+      "coordSource": "commons-gps",
+      "summary": "岭南第一瀑，粤东避暑溯溪的山水秘境",
+      "highlights": [
+        "位于揭西县京溪园镇北部粗坑村、粗坑河上游的大北山中，瀑布群处于海拔800多米的山谷",
+        "核心景观飞虹瀑布宽约80米、落差约50米，瀑面如银帘倒悬，瀑下潭水碧清，潭边有「海龟石」「海龙石」等象形巨石",
+        "不足1000米的河段上集中了银河飞瀑（落差近120米）、三叠瀑布等瀑群，以及无名崆、长寿潭等天然奇观",
+        "景区为国家级AAAA级旅游景区，2002年7月启动开发，2004年5月试业，2006年「五一」正式对游客开放"
+      ],
+      "tips": [
+        "沿谷步行道需溯溪而上，全程台阶与湿滑路段不少，建议穿防滑溯溪鞋并备好备用衣物",
+        "飞虹瀑在晴朗上午较易出现彩虹，有摄影需求建议尽早入园、避开午后强光",
+        "山区气温低于市区，夏季也较凉爽适合避暑，但雨后水大路滑，需留意台阶与溪石",
+        "景区面积不大，沿途设有两个观景亭与游客服务中心，可按「飞虹瀑—银河飞瀑—三叠瀑布」的顺序徒步串联；门票与开放时间以景区官方当日公告为准，出发前建议先确认"
+      ],
+      "bestSeason": "4月至10月水量充沛、彩虹常见；冬季枯水期瀑布规模明显变小",
+      "visitMinutes": 150,
+      "factSources": [
+        "https://baike.baidu.com/item/%E6%8F%AD%E8%A5%BF%E9%BB%84%E6%BB%A1%E7%A3%9C%E7%80%91%E5%B8%83%E7%BE%A4/3296538",
+        "https://mzrb.meizhou.cn/html/2024-12/17/content_372531.htm",
+        "https://baike.baidu.com/view/9294460.htm"
+      ],
+      "photos": [
+        {
+          "file": "Huangmanzhai.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Huangmanzhai.jpg",
+          "author": "Michaelphillipr",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Michaelphillipr / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "The top waterfall (Rainbow fall) of the five Huangmanzhai falls in Jiexi county, Guangdong, China",
+          "photoGps": null,
+          "takenAt": "2018-11-11 09:15:33",
+          "localPath": "assets/raw/jiexi-huangmanzhai.jpg",
+          "width": 1600,
+          "height": 1067,
+          "seen": "横向构图，白日实拍。画面正中是一道宽大的多级跌水瀑布从灰褐色岩壁上分成数股倾泻而下，落入下方碧绿的深潭中，水雾弥漫。左右两侧是长满蕨类与灌木的陡峭山坡和裸露的岩石。前景是一条仿木栈道与木桩链条栏杆，栏杆旁站着多位游客在拍照、驻足观赏；右侧立着红色中文景区说明牌与警示牌。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "puning-deanli",
+      "name": "德安里（普宁洪阳古民居群）",
+      "tier": 3,
+      "lat": 23.43649,
+      "lon": 116.21222,
+      "coordSource": "commons-gps",
+      "summary": "潮汕现存最大的府第式古村落，水师提督方耀家族所建",
+      "highlights": [
+        "位于普宁故城洪阳镇南村，是清末广东水师提督方耀家族的集居寨，始建于清同治十年（1871年），光绪十六年（1890年）全面建成",
+        "老寨格局俗称「百鸟朝凰」，中寨、新寨为潮汕传统民居「驷马拖车」，三寨均以大宗祠为中心，外修护寨河",
+        "占地6.3万平方米、建筑面积3.2万平方米，房屋总数773间，是罕见的府第式巨型建筑群",
+        "现为国家AAA级旅游景区、中国传统村落、首批广东省古村落与第五批广东省文物保护单位，寨内设有德安里博物馆、美术馆与古玩城"
+      ],
+      "tips": [
+        "「古玩墟」每逢周六开墟，赶墟日进寨逛古玩摊最能感受洪阳的人情味",
+        "寨内有方氏族人的除夕「粿汤」习俗与传统排水明沟系统，边走边看建筑细节最能读懂潮汕民居智慧",
+        "建筑群分老寨、中寨、新寨三部分，步行串联较费时，建议预留两小时以上",
+        "属揭阳流沙会议红色主题历史文化游径的一站，可与普宁红宫、培风塔等一并串联成线"
+      ],
+      "bestSeason": "秋冬与早春，避开台风与雨季；周六墟日体验感最佳",
+      "visitMinutes": 120,
+      "factSources": [
+        "https://static.nfapp.southcn.com/content/202201/18/c6143486.html",
+        "https://news.qq.com/rain/a/20220127A07HYR00",
+        "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%AE%89%E9%87%8C_(%E6%8F%AD%E9%98%B3%E5%B8%82)",
+        "http://www.jieyang.gov.cn/ptzl/kpzl/kpdt/content/post_451443.html"
+      ],
+      "photos": [
+        {
+          "file": "Puning Hongyang De'anli 2014.01.19 13-30-33.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:Puning_Hongyang_De%27anli_2014.01.19_13-30-33.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Zhangzhugang / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "德安里",
+          "photoGps": [23.436492, 116.212217],
+          "takenAt": "2014-01-19 13:30:33",
+          "localPath": "assets/raw/puning-deanli.jpg",
+          "width": 1600,
+          "height": 1067,
+          "seen": "横向构图，白日实拍。画面是一长排连绵的潮汕传统民居，硬山顶式的灰黑色筒瓦屋面层层叠叠，屋脊起翘成燕尾脊，墙体是灰白的贝灰三合土。屋檐下挂着多只红灯笼，中间挂着德安里景点介绍展板。建筑前方是一片开阔的白色铺地广场，有孩子在小推车旁玩耍、成人推着婴儿车，左侧停着几辆汽车，远处立着一棵高大的椰子树。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    },
+    {
+      "id": "jieyang-shuangfengsi",
+      "name": "双峰寺",
+      "tier": 3,
+      "lat": 23.53399,
+      "lon": 116.35068,
+      "coordSource": "commons-gps",
+      "summary": "揭阳规模最大的古寺院，「双峰晚钟」入选揭阳八景",
+      "highlights": [
+        "位于揭阳市榕城区马山窠，是揭阳市佛教协会所在，为揭阳规模最大的古寺院",
+        "与潮州开元寺、潮阳灵山寺并称「潮郡三大名刹」",
+        "「双峰晚钟」为揭阳八景之一，寺院至今仍保留着每日傍晚的撞钟传统",
+        "为揭阳市文物保护单位，公布时间为1993年，类型为古建筑"
+      ],
+      "tips": [
+        "与揭阳学宫、进贤门城楼同处榕城古城一带，可安排在同一天顺路步行游览",
+        "属佛教活动场所，殿内多禁拍照，进入殿堂前请留意提示并保持安静",
+        "傍晚时分可感受「双峰晚钟」的气氛，钟声与晚祷是这里最有味道的部分",
+        "寺内供奉释迦牟尼佛、药师佛、阿弥陀佛等造像，爱好者可重点看大雄宝殿一带"
+      ],
+      "bestSeason": "全年皆宜；傍晚撞钟时段与农历节日期间最有潮汕寺庙氛围",
+      "visitMinutes": 45,
+      "factSources": [
+        "https://zh.wikipedia.org/wiki/%E5%8F%8C%E5%B3%B0%E5%AF%BA",
+        "https://static.nfnews.com/content/202102/20/c4817212.html?enterColumnId=11959"
+      ],
+      "photos": [
+        {
+          "file": "双峰寺大雄宝殿.jpg",
+          "commonsPage": "https://commons.wikimedia.org/wiki/File:%E5%8F%8C%E5%B3%B0%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.jpg",
+          "author": "Thyj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "attribution": "摄影：Thyj / Wikimedia Commons / CC BY-SA 4.0",
+          "desc": "双峰寺大雄宝殿",
+          "photoGps": [23.533986, 116.350678],
+          "takenAt": "2017-09-18 15:46:40",
+          "localPath": "assets/raw/jieyang-shuangfengsi.jpg",
+          "width": 1600,
+          "height": 1200,
+          "seen": "横向构图，白日实拍。画面中央是双峰寺大雄宝殿正面，黄琉璃瓦歇山顶带龙形脊饰与卷草纹脊端，屋脊上有双龙戏珠。正中悬挂黑底金字的「大雄寶殿」匾额。殿前挂着黄色遮阳篷与红灯笼，右侧有一座黑色多层铜塔式香炉（宝鼎），左侧立着写有「观音灶水陆法会僧众起」的红色法会公告牌；殿前空地上堆放着成箱的纸扎香烛与「金龙鱼」纸箱供品。",
+          "verified": true
+        }
+      ],
+      "noPhotoReason": null
+    }
+  ]
+}

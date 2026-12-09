@@ -1,0 +1,587 @@
+{
+ "spots": [
+  {
+   "id": "food-chaozhou-xilu",
+   "name": "西马路·牌坊街小吃圈",
+   "city": "潮州",
+   "tier": 1,
+   "lat": 23.66732,
+   "lon": 116.64209,
+   "coordSource": "nominatim",
+   "summary": "潮州古城西马路小吃带，胡荣泉鸭母捻与甘草水果老铺集中",
+   "tips": [
+    "老铺多在午后出盘，傍晚摊位最齐",
+    "鸭母捻按颗售卖，先尝后买",
+    "甘草水果偏甜易齁，适合买少量带走",
+    "牌坊街沿线多石板路，步行鞋更省力"
+   ],
+   "visitMinutes": 60,
+   "factSources": [
+    "https://m.toutiao.com/article/7680070573560496640",
+    "https://m.toutiao.com/article/7641502527318278656",
+    "https://www.chaozhou.gov.cn/ywdt/czyw/content/mpost_3989448.html",
+    "https://commons.wikimedia.org/wiki/File:鴨母捻.jpg"
+   ],
+   "elev": 15,
+   "photos": [
+    {
+     "file": "鴨母捻.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:鴨母捻.jpg",
+     "author": "三珺",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2016-10-04",
+     "desc": "潮州胡荣泉鸭母捻。鸭母捻属于甜汤圆类，但尾部略尖，像鸭子屁股。汤用银耳、番薯等甜汤。",
+     "seen": "白色瓷碗盛浅琥珀色甜汤，碗中三颗饱满白色糯米圆子（尾端略尖），散着半透明银耳丝、一小块橙黄色薯块与一小块黄绿色配料；白色瓷汤勺斜搭碗沿；深色刮痕木桌，左侧自然光。",
+     "note": "菜品照片（甜汤与鸭母捻实物），非店铺门头或装修实景；据 Commons 图片说明，拍摄地点为潮州胡荣泉老铺。",
+     "crop": null,
+     "rawPath": "assets/raw/food-chaozhou-xilu.jpg",
+     "localPath": "tmp/photos/food-chaozhou-xilu.jpg"
+    }
+   ],
+   "dishes": [
+    "鸭母捻（尾部略尖的糯米甜汤圆）",
+    "甘草水果（腌渍蜜饯）",
+    "春饼",
+    "潮州粿条"
+   ],
+   "bestTime": "午后至傍晚",
+   "coordEvidence": "西马路, 西新街道, 湘桥区, 潮州市, 广东省, 521000, 中国"
+  },
+  {
+   "id": "food-chaozhou-guantang",
+   "name": "官塘镇牛肉火锅",
+   "city": "潮州",
+   "tier": 1,
+   "lat": 23.61924,
+   "lon": 116.72294,
+   "coordSource": "nominatim",
+   "summary": "官塘发源地的潮汕牛肉火锅，鲜切吊龙五花趾现涮",
+   "tips": [
+    "选肥瘦相间的部位，冷锅下汤烫至变色即可",
+    "肉片越薄越宜快涮，久煮发柴",
+    "可先问当日鲜牛到货情况再点部位",
+    "蘸沙茶酱，另配一碗炒粿条更完整"
+   ],
+   "visitMinutes": 90,
+   "factSources": [
+    "https://www.xiangqiao.gov.cn/xwsd/bmzx/content/post_3979536.html",
+    "https://static.nfnews.com/content/202611/09/c12979435.html",
+    "https://baike.baidu.com/item/官塘牛肉火锅/67484894",
+    "https://zh.wikipedia.org/wiki/官塘镇",
+    "https://zh.wikipedia.org/wiki/潮汕牛肉火锅"
+   ],
+   "elev": 21,
+   "photos": [
+    {
+     "file": "20150217 潮州牛肉福 10 蔥爆牛肉 (16623579481).jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:20150217_潮州牛肉福_10_蔥爆牛肉_(16623579481).jpg",
+     "author": "振威 企鵝",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "takenAt": "2015-02-17",
+     "desc": "20150217_潮州牛肉福_10_蔥爆牛肉",
+     "seen": "白底描花圆盘上堆着一大盘深褐色炒牛肉片，间有翠绿蒜段与葱白，表面挂汁发亮；浅棕木桌面，背景一只白盘虚焦，室内暖光。",
+     "note": "菜品照片（一盘葱爆牛肉），非官塘牛肉火锅门店实景；照片 GPS 指向台湾高雄，拍摄地为台南一带餐厅，故不能当作潮州官塘本店照片。",
+     "crop": null,
+     "rawPath": "assets/raw/food-chaozhou-guantang.jpg",
+     "localPath": "tmp/photos/food-chaozhou-guantang.jpg"
+    }
+   ],
+   "dishes": [
+    "吊龙（嫩肉）",
+    "五花趾（带筋脆肉）",
+    "手打牛肉丸",
+    "牛腩与牛筋"
+   ],
+   "bestTime": "傍晚至夜间",
+   "coordEvidence": "官塘镇, 潮州市, 广东省, 中国"
+  },
+  {
+   "id": "food-chaozhou-fenghuang",
+   "name": "凤凰镇单丛茶·工夫茶",
+   "city": "潮州",
+   "tier": 2,
+   "lat": 23.90621,
+   "lon": 116.69842,
+   "coordSource": "nominatim",
+   "summary": "凤凰山下单丛茶产区，潮州工夫茶艺列为国家级非遗",
+   "tips": [
+    "凤凰镇茶行多分布在各茶山路口，可顺路试饮",
+    "单丛香型高，建议从清香型入门再试浓香",
+    "工夫茶讲究低斟慢饮，可看茶艺师手法",
+    "买茶先试后购，认准山场与工艺"
+   ],
+   "visitMinutes": 90,
+   "factSources": [
+    "https://zh.wikipedia.org/wiki/工夫茶",
+    "https://zh.wikipedia.org/wiki/凤凰单丛",
+    "https://commons.wikimedia.org/wiki/File:Kung_fu_cha_-_Shanghai_-_2013-08-15_-_1411.jpg"
+   ],
+   "elev": 360,
+   "photos": [
+    {
+     "file": "Kung fu cha - Shanghai - 2013-08-15 - 1411.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Kung_fu_cha_-_Shanghai_-_2013-08-15_-_1411.jpg",
+     "author": "PierreSelim",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "takenAt": "2013-08-15",
+     "desc": "Gongfu tea ceremony (Gong fu cha) in Shanghai.",
+     "seen": "室内茶席：一位穿红色对襟上衣的女茶艺师正俯身用紫砂壶出汤注入公道杯；前景木桌上摆满紫砂壶、盖碗、公道杯、玻璃壶与茶宠摆件，左侧有电热水壶与红色加热指示灯；墙纸印满「清氣」二字与紫砂壶图案，右侧货架陈列红色茶叶礼盒。",
+     "note": "工夫茶冲泡场景照（茶艺师正在注水，主体是茶席与紫砂壶、盖碗、公道杯等茶具），不是凤凰镇茶山或茶行实景，也不是茶汤特写；拍摄地为上海一间茶室，非凤凰镇本店。",
+     "crop": null,
+     "rawPath": "assets/raw/food-chaozhou-fenghuang.jpg",
+     "localPath": "tmp/photos/food-chaozhou-fenghuang.jpg"
+    }
+   ],
+   "dishes": [
+    "凤凰单丛（鸭屎香、银花香）",
+    "潮州工夫茶（盖碗低斟）",
+    "单丛冷泡茶"
+   ],
+   "bestTime": "上午至午后",
+   "coordEvidence": "凤凰镇, 潮安区, 潮州市, 广东省, 中国"
+  },
+  {
+   "id": "food-shantou-longyan",
+   "name": "龙眼南路美食街",
+   "city": "汕头",
+   "tier": 1,
+   "lat": 23.35988,
+   "lon": 116.70617,
+   "coordSource": "nominatim",
+   "summary": "汕头金平区龙眼南路夜市排档一条街，粿条与打冷为主",
+   "tips": [
+    "夜市档口傍晚才陆续开档，早到可选到干净铺面",
+    "粿条汤分清汤与浓汤底，按口味选",
+    "打冷海鲜现捞现煮，点单前先确认品种",
+    "生腌属冷食，肠胃敏感者少量尝试"
+   ],
+   "visitMinutes": 90,
+   "factSources": [
+    "https://news.qq.com/rain/a/20260713A04TRE00",
+    "https://www.strtv.cn/shantou/content/202607/14/c178669.html",
+    "https://m.lovetly.com/article/111753.htm",
+    "http://www.haocanba.com/archives/9570"
+   ],
+   "elev": 10,
+   "photos": [
+    {
+     "file": "Teochew rice noodle soup (潮州粿條).jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Teochew_rice_noodle_soup_(潮州粿條).jpg",
+     "author": "NeoBatfreak",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2018-05-27",
+     "desc": "A bowl of Teochew rice noodle soup (潮州粿條), taken in Clovis, CA.",
+     "seen": "白色大碗盛清汤潮州粿条，汤面漂着切好的猪肉片、几颗肉丸、几片白萝卜与蒜头，葱花撒在右侧；米色台面上摆着水杯与一副眼镜，浅灰背景，整体偏灰白、光线平淡。",
+     "note": "菜品照片（一碗潮州粿条汤），非龙眼南路美食街实景；拍摄地为美国加州 Clovis 的家庭餐桌。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-longyan.jpg",
+     "localPath": "tmp/photos/food-shantou-longyan.jpg"
+    }
+   ],
+   "dishes": [
+    "潮州粿条汤",
+    "牛杂粿条",
+    "打冷（白灼海产）",
+    "汕头生腌"
+   ],
+   "bestTime": "傍晚至夜间",
+   "coordEvidence": "龙眼南路, 东方街道, 金平区, 汕头市, 广东省, 515000, 中国"
+  },
+  {
+   "id": "food-shantou-zhujiang",
+   "name": "珠江路美食街",
+   "city": "汕头",
+   "tier": 2,
+   "lat": 23.38006,
+   "lon": 116.73386,
+   "coordSource": "nominatim",
+   "summary": "汕头龙湖区珠江路夜市，蚝烙与粿汁等小吃聚集",
+   "tips": [
+    "蚝烙现煎现上，趁热吃边缘更脆",
+    "潮汕人爱蘸鱼露或桔酱，可先少蘸试味",
+    "夜市摊位集中在傍晚时段，往后更热闹",
+    "生腌与熟食分区摆卖，注意看标识"
+   ],
+   "visitMinutes": 75,
+   "factSources": [
+    "https://www.strtv.cn/shantou/content/202607/14/c178669.html",
+    "https://news.qq.com/rain/a/20260713A04TRE00",
+    "https://m.lovetly.com/article/111753.htm",
+    "http://www.haocanba.com/archives/9570"
+   ],
+   "elev": 12,
+   "photos": [
+    {
+     "file": "Oyster omelette.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Oyster_omelette.jpg",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2008-09-28",
+     "desc": "Teochew Chiuchow cuisine; oyster omelette",
+     "seen": "橙色圆盘中一圈金黄酥脆的煎蚝烙饼皮，中心浇着半透明蚝肉与浅褐色芡汁，缀以绿色芫荽叶与葱段；背景露出白瓷小碟与一只盛红酱的碗，室内灯光偏黄。",
+     "note": "菜品照片（一盘潮汕蚝烙），非珠江路美食街实景；拍摄地为上海。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-zhujiang.jpg",
+     "localPath": "tmp/photos/food-shantou-zhujiang.jpg"
+    }
+   ],
+   "dishes": [
+    "潮汕蚝烙",
+    "粿汁",
+    "牛肉丸汤",
+    "甘草水果"
+   ],
+   "bestTime": "傍晚至夜间",
+   "coordEvidence": "珠江路, 新津街道, 龙湖区, 汕头市, 广东省, 515041, 中国"
+  },
+  {
+   "id": "food-shantou-laocheng",
+   "name": "小公园老城小吃",
+   "city": "汕头",
+   "tier": 1,
+   "lat": 23.35783,
+   "lon": 116.66945,
+   "coordSource": "nominatim",
+   "summary": "小公园骑楼老城的老字号小吃带，粽球与卤味集中在升平路周边",
+   "tips": [
+    "粽球多现蒸现卖，热吃米香最足",
+    "粽球属糯米主食，分食更合适",
+    "卤味切件冷吃，配蒜泥醋更解腻",
+    "骑楼连廊可遮雨，沿连廊串店步行"
+   ],
+   "visitMinutes": 75,
+   "factSources": [
+    "https://www.lovetly.com/article/112240.htm",
+    "https://m.lovetly.com/article/111753.htm",
+    "https://commons.wikimedia.org/wiki/File:Zongzi_-_Phrynium_leaves_-20140204.jpg"
+   ],
+   "elev": 9,
+   "photos": [
+    {
+     "file": "Zongzi - Phrynium leaves -20140204.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Zongzi_-_Phrynium_leaves_-20140204.jpg",
+     "author": "DragonSamYU",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2014-02-04",
+     "desc": "Zongzi from the border between Guangdong and Guangxi, China. The variant is wrapped in Phrynium leaves, which would give green color to sticky rice on the surface; while the filling contain mung beans, as well as fatty pork, salted egg york or dried duck.",
+     "seen": "不锈钢大盆里堆着七八个用大片青绿粽叶包裹、竹篾交叉捆扎的方形糯米粽，叶面油亮；盆放在花色桌布上，背景可见另一只盛饭的白碗、一只纸杯与坐着进食的人的手，光线自侧后方窗户逆射，主体略欠曝。",
+     "note": "菜品照片（不锈钢盆里堆着用粽叶包裹、竹篾捆扎的糯米粽），非小公园店铺实景；拍摄地在粤桂交界的乡村集市一带，与汕头小公园店内的潮式粽球不完全同款。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-laocheng.jpg",
+     "localPath": "tmp/photos/food-shantou-laocheng.jpg"
+    }
+   ],
+   "dishes": [
+    "潮式粽球（糯米粽）",
+    "老妈宫粽球",
+    "飘香小食店虾米笋粿",
+    "春梅里卤鹅"
+   ],
+   "bestTime": "上午至午后",
+   "coordEvidence": "小公园, 小公园街道, 金平区, 汕头市, 广东省, 515031, 中国"
+  },
+  {
+   "id": "food-shantou-chaoyang",
+   "name": "潮阳棉城粿食",
+   "city": "汕头",
+   "tier": 2,
+   "lat": 23.26892,
+   "lon": 116.60996,
+   "coordSource": "nominatim",
+   "summary": "潮阳棉城的粿食一条街，鲎粿与各式潮汕粿是招牌",
+   "tips": [
+    "鲎粿原用鲎肉，现多以鲜虾替代",
+    "粿食多在清晨现蒸，出笼售完即止",
+    "棉城老街店铺分散，可沿街步行串吃",
+    "红蟹籽顶的粿趁热吃，外皮最软"
+   ],
+   "visitMinutes": 60,
+   "factSources": [
+    "https://www.gd.gov.cn/zjgd/lnms/stms/content/post_111663.html",
+    "https://www.stwhyun.com/symbolInfo.html?id=12&articleId=68",
+    "https://baike.baidu.com/item/鲎粿/768021.htm",
+    "https://www.ce.cn/cysc/sp/info/202103/31/t20210331_36427042.shtml"
+   ],
+   "elev": 99,
+   "photos": [
+    {
+     "file": "Hao-Kuih.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Hao-Kuih.jpg",
+     "author": "Jannnne",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2014-12-29",
+     "desc": "a traditional snack in Chaoshan area",
+     "seen": "深色平面上并排摆着几块浅白色方形粿块，粿面正中各嵌着一片橙红色蟹籽/虾籽状浇头，边缘可见浅色内馅与一层深色粿壳；近距拍摄，画面偏暗、颗粒与网点纹明显。",
+     "note": "菜品照片（潮汕粿类，Commons 描述为「潮汕地区传统小吃」），非潮阳棉城店铺实景；画面为极近距离特写、光线偏暗且有明显颗粒与网点纹，拍摄地点未标注。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-chaoyang.jpg",
+     "localPath": "tmp/photos/food-shantou-chaoyang.jpg"
+    },
+    {
+     "file": "Assorted Teochew kueh.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Assorted_Teochew_kueh.jpg",
+     "author": "Jpatokal",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2021-07-23",
+     "desc": "Assorted Teochew kueh (粿) steamed dumplings. Clockwise from top right: two png kueh (食粿) in pink and white, soon kueh (笋粿) and ku chai kueh (韭菜粿). From Soon Fatt Kueh, Singapore.",
+     "seen": "白瓷盘上并排摆着四只潮汕蒸粿：右上粉红色圆形食粿，表面压出放射状花纹；右下半透明白色圆粿带螺旋花边；左下透亮白色椭圆粿，可见内部馅料；左上乳白色三角粿，粿皮油亮。桌面浅木色，室内暖光。",
+     "note": "菜品照片（四款潮汕蒸粿摆盘），非潮阳棉城店铺实景，也不是鲎粿本身；据 Commons 图片说明，拍摄地为新加坡 Soon Fatt Kueh 粿店。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-chaoyang-2.jpg",
+     "localPath": "tmp/photos/food-shantou-chaoyang-2.jpg"
+    }
+   ],
+   "dishes": [
+    "鲎粿（红蟹籽顶）",
+    "潮汕蒸粿（笋粿、韭菜粿、食粿）",
+    "粿条汤"
+   ],
+   "bestTime": "清晨至上午",
+   "coordEvidence": "潮阳孔庙, 城南街道, 潮阳区, 汕头市, 广东省, 中国（棉城城区锚点，OSM 无「棉城」地名节点）"
+  },
+  {
+   "id": "food-shantou-nanao",
+   "name": "南澳青澳湾海鲜",
+   "city": "汕头",
+   "tier": 1,
+   "lat": 23.43809,
+   "lon": 117.13569,
+   "coordSource": "nominatim",
+   "summary": "南澳青澳湾渔港海鲜，避风塘渔船回港直供",
+   "tips": [
+    "渔船回港时段可先看渔获再挑店",
+    "海鲜按斤计价，点单前先确认品种与单价",
+    "白灼与清蒸最能尝到海产原味",
+    "周末车流集中，可提前安排停车与返程"
+   ],
+   "visitMinutes": 90,
+   "factSources": [
+    "https://m.lovetly.com/article/112294.htm",
+    "https://www.toutiao.com/article/7650682876022882859/",
+    "https://www.tttl.cn/gonglue/8622586281.html"
+   ],
+   "elev": 12,
+   "photos": [
+    {
+     "file": "Teochew pomfret.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Teochew_pomfret.jpg",
+     "author": "Chensiyuan",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2008-09-14",
+     "desc": "Chiuchow Teochew cuisine; steamed fish",
+     "seen": "白色长盘中一尾对半剖开的清蒸鱼，鱼身银灰、鱼眼清晰，腹中夹着两根完整红辣椒与一撮青葱，盘中垫着绿色芥蓝与姜丝，汤汁清亮；桌面为深色，左上角露出另一只白碟。",
+     "note": "菜品照片（一尾清蒸鲳鱼配时蔬），非南澳青澳湾海鲜排档实景；拍摄地为上海。",
+     "crop": null,
+     "rawPath": "assets/raw/food-shantou-nanao.jpg",
+     "localPath": "tmp/photos/food-shantou-nanao.jpg"
+    }
+   ],
+   "dishes": [
+    "白灼海鱼（马鲛、黄花鱼）",
+    "清蒸海鱼",
+    "盐焗海鲜",
+    "生腌虾姑"
+   ],
+   "bestTime": "傍晚至夜间",
+   "coordEvidence": "青澳湾, 南澳县, 汕头市, 广东省, 中国"
+  },
+  {
+   "id": "food-chenghai-lue",
+   "name": "澄海狮头鹅·卤鹅",
+   "city": "汕头",
+   "tier": 1,
+   "lat": 23.47212,
+   "lon": 116.74531,
+   "coordSource": "nominatim",
+   "summary": "澄海狮头鹅产区，卤鹅为国家地理标志产品",
+   "tips": [
+    "狮头鹅以鹅头最经典，可按部位点单",
+    "卤鹅现卤现斩，肥瘦层次分明",
+    "配芫荽与蒜泥酱可解腻",
+    "澄海多食热卤，注意端上时是否现斩"
+   ],
+   "visitMinutes": 75,
+   "factSources": [
+    "https://static.nfapp.southcn.com/content/202301/04/c7232926.html",
+    "http://www.chenghai.gov.cn/ch/zwgk/zwwgkzl/jggk/content/post_2112423.html",
+    "https://www.thepaper.cn/newsDetail_forward_25280850"
+   ],
+   "elev": 6,
+   "photos": [
+    {
+     "file": "Bangkok Chinese braised goose.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Bangkok_Chinese_braised_goose.jpg",
+     "author": "Phoebus 28",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2023-11-01",
+     "desc": "Chinese braised goose on the 4th floor of Street Food Gourmet, Seacon Bang Khae, BKK.",
+     "seen": "白色椭圆盘上码着大批切好的卤鹅件，肥瘦相间、表皮油亮，浸在深琥珀色卤汁里，中间点缀一枝新鲜芫荽；右上角另有一块切成三角形的褐色卤鹅肝；桌面浅木色，背景有装辣椒酱的小白碗、腌姜小碟与一只盛深色酱汁的白杯。",
+     "note": "菜品照片（一整盘切件潮州卤鹅，Commons 收录于 Teochew braised geese 分类），非澄海狮头鹅养殖场或澄海卤味店实景；拍摄地为曼谷 Seacon Bang Khae 美食广场。",
+     "crop": null,
+     "rawPath": "assets/raw/food-chenghai-lue.jpg",
+     "localPath": "tmp/photos/food-chenghai-lue.jpg"
+    }
+   ],
+   "dishes": [
+    "澄海狮头鹅（卤鹅）",
+    "卤鹅头与鹅掌",
+    "卤鹅饭",
+    "鹅肉火锅"
+   ],
+   "bestTime": "中午至傍晚",
+   "coordEvidence": "澄华街道, 澄海区, 汕头市, 广东省, 中国"
+  },
+  {
+   "id": "food-jieyang-kueizhi",
+   "name": "榕城粿汁·乒乓粿",
+   "city": "揭阳",
+   "tier": 2,
+   "lat": 23.52789,
+   "lon": 116.36234,
+   "coordSource": "nominatim",
+   "summary": "揭阳榕城老城的粿汁与乒乓粿，清晨早餐刚需",
+   "tips": [
+    "粿汁为现做现蒸，米浆需现点现蒸",
+    "乒乓粿圆而扁，常夹在粿汁里一起吃",
+    "卤味内脏可按喜好选，接受度因人而异",
+    "早市摊位陆续收档，想吃需趁早"
+   ],
+   "visitMinutes": 45,
+   "factSources": [
+    "https://static.nfnews.com/content/202605/11/c12415574.html",
+    "https://ep.ycwb.com/epaper/ywdf/html/2026-10/09/content_641_768212.htm",
+    "https://www.jynews.net/newsWeb/toDetail?desId=207905",
+    "https://www.lovetly.com/article/112253.htm",
+    "https://zh.wikipedia.org/wiki/粿汁"
+   ],
+   "elev": 10,
+   "photos": [
+    {
+     "file": "粿汁.jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:粿汁.jpg",
+     "author": "三珺",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2016-10-02",
+     "desc": "汕头广场潮州粿汁。内有卤制的猪肠、猪肚、猪大肠、鸡蛋等。",
+     "seen": "白色小碗里盛着半透明白色粿片与褐色卤汁，面上摆着卤猪肠、猪肚片、几片香肠与香菇，撒着翠绿葱花；一把白色瓷汤勺搁在碗沿，两根深色木筷斜搭碗边；背景是不锈钢台面。",
+     "note": "菜品照片（一碗卤猪杂潮州粿汁），非揭阳榕城粿汁摊实景；据 Commons 图片说明，拍摄地点为汕头广场。",
+     "crop": null,
+     "rawPath": "assets/raw/food-jieyang-kueizhi.jpg",
+     "localPath": "tmp/photos/food-jieyang-kueizhi.jpg"
+    }
+   ],
+   "dishes": [
+    "粿汁（卤猪肠、猪肚、猪大肠）",
+    "乒乓粿（圆粿）",
+    "猪杂粿汁",
+    "鼠壳粿"
+   ],
+   "bestTime": "清晨至上午",
+   "coordEvidence": "榕城区, 揭阳市, 广东省, 中国"
+  },
+  {
+   "id": "food-puning-hongyang",
+   "name": "普宁洪阳粿汁·普宁豆干",
+   "city": "揭阳",
+   "tier": 2,
+   "lat": 23.43668,
+   "lon": 116.21536,
+   "coordSource": "nominatim",
+   "summary": "普宁洪阳老街的粿汁与炸豆干，咸香酥脆",
+   "tips": [
+    "普宁豆干现炸最香，摊边即吃最佳",
+    "豆干蘸韭菜盐水是本地吃法",
+    "洪阳粿汁配油条泡着吃",
+    "老街摊位集中在上午出摊"
+   ],
+   "visitMinutes": 60,
+   "factSources": [
+    "https://static.nfnews.com/content/202605/11/c12415574.html",
+    "https://ep.ycwb.com/epaper/ywdf/html/2026-10/09/content_641_768212.htm",
+    "https://www.jynews.net/newsWeb/toDetail?desId=207905",
+    "https://www.lovetly.com/article/112253.htm"
+   ],
+   "elev": 8,
+   "photos": [
+    {
+     "file": "Fried Tofu (炸豆腐).jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Fried_Tofu_(炸豆腐).jpg",
+     "author": "NeoBatfreak",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "takenAt": "2018-01-06",
+     "desc": "A dish of fried tofu with dipping sauce. Taken in Clovis, California.",
+     "seen": "白色长盘上摆着二十来块切成方块的炸豆腐，表面金黄起泡、边角略焦；左侧另有一只白瓷小碟盛浅黄色蘸汁；米黄色台面上有油点，室内光偏暖。",
+     "note": "菜品照片（一盘炸豆干配蘸料碟），作为普宁豆干的形制参考，非普宁洪阳摊位实景；拍摄地为美国加州 Clovis。",
+     "crop": null,
+     "rawPath": "assets/raw/food-puning-hongyang.jpg",
+     "localPath": "tmp/photos/food-puning-hongyang.jpg"
+    }
+   ],
+   "dishes": [
+    "普宁豆干（现炸外酥）",
+    "普宁粿条汤",
+    "洪阳粿汁（卤猪杂）"
+   ],
+   "bestTime": "清晨至上午",
+   "coordEvidence": "洪阳大道, 普宁市, 揭阳市, 广东省, 中国"
+  },
+  {
+   "id": "food-jiexi-leicha",
+   "name": "揭西河婆擂茶",
+   "city": "揭阳",
+   "tier": 2,
+   "lat": 23.43937,
+   "lon": 115.83053,
+   "coordSource": "nominatim",
+   "summary": "揭西河婆擂茶为地理标志产品，擂茶饭配菜码花生",
+   "tips": [
+    "擂茶需用擂棍把茶叶与花生芝麻擂成糊",
+    "配菜自由：菜心、豆干、咸菜、炒米",
+    "茶汤带苦回甘，趁热喝",
+    "河婆老街有擂茶馆，可体验现擂"
+   ],
+   "visitMinutes": 60,
+   "factSources": [
+    "https://www.peopleapp.com/rmharticle/30026317666",
+    "https://dfz.gd.gov.cn/sqyl/fwzwhyc/content/post_4962466.html",
+    "https://www.thepaper.cn/newsDetail_forward_29847704"
+   ],
+   "elev": 44,
+   "photos": [
+    {
+     "file": "Kenny's Mum's 擂茶饭 Lei Cha Rice (1576303537).jpg",
+     "commonsPage": "https://commons.wikimedia.org/wiki/File:Kenny's_Mum's_擂茶饭_Lei_Cha_Rice_(1576303537).jpg",
+     "author": "Alpha",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "takenAt": "2007-10-01",
+     "desc": "Kenny's Mum 擂茶饭 Lei Cha Rice (pounded tea rice), a typical Hakka dish. Made with 擂茶 Lei Cha \"soup\", rice and various shredded and diced vegetables, topped with peanuts! The toppings include: 豆腐 pan-fried tofu, 菜脯 diced preserved radish, 青豆 French beans, 芥菜 Chinese mustard, 芥蓝 Kai-lan, Chinese kale, 大菜 leeks, Silverbeet, 花生 roasted peanuts",
+     "seen": "灰蓝色陶瓷大碗里盛着擂茶饭：底为米饭与深绿色炒青菜，中间堆着浅绿色咸菜丁、芹菜段与深色豆干块，顶层撒着十几颗烘香花生仁；碗沿一圈深色边纹，桌面上还有一只白杯。",
+     "note": "菜品照片（一碗擂茶饭，含擂茶汤、米饭、菜码与花生），非揭西河婆擂茶馆实景；拍摄地为澳大利亚墨尔本。",
+     "crop": null,
+     "rawPath": "assets/raw/food-jiexi-leicha.jpg",
+     "localPath": "tmp/photos/food-jiexi-leicha.jpg"
+    }
+   ],
+   "dishes": [
+    "擂茶（饭茶、菜茶）",
+    "擂茶饭（擂茶汤配米饭与菜码）",
+    "炒米与花生芝麻配料"
+   ],
+   "bestTime": "上午至午后",
+   "coordEvidence": "河婆街道, 揭阳市, 揭西县, 广东省, 中国"
+  }
+ ]
+}
